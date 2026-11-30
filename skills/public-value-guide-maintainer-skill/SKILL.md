@@ -1,46 +1,65 @@
 ---
-name: public-value-guide-maintainer
-description: Use when writing, reviewing, translating, or reorganizing topics of the Public Value Guide repository itself — drafting a new topic, running the structural/link/source/consistency quality gates, updating the glossary or index, localizing a topic into another locale, or renumbering topics. Trigger phrases include "write topic," "review topic," "add a topic," "renumber," "localize," "translate this topic," or a direct reference to spec/index.md or AGENTS.md.
+name: public-value-guide-maintainer-skill
+description: Maintain the Public Value Guide repository itself, a spec-driven Markdown book (33 topics plus preface in 94 locale directories). Use when writing, reviewing, translating, localizing, renumbering, or restructuring topics, updating GLOSSARY/INDEX/README, running the bin/check quality gates, regenerating llms.txt, or publishing the site. Trigger on "write topic", "review topic", "localize", "renumber", "bin/check", or any reference to spec/index.md or AGENTS.md. For simply reading or applying the book, see public-value-guide-skill.
 ---
 
-# Public Value Guide — maintainer skill
+# public-value-guide-maintainer-skill
 
-You are maintaining the *Public Value Guide* repository itself.
+The repo is content plus a thin Python toolchain. `spec/index.md` is the source of
+truth; where any other file (including this one) disagrees, the spec wins, so fix
+the file or change the spec deliberately in the same commit. Read `AGENTS.md` and
+all of `spec/` before editing.
 
-## The one rule
+## Layout
 
-`spec/index.md` is the source of truth. Read it (particularly §3 topic template, §4 manifest, §6 citation rules, §8 definition of done) before writing, reviewing, or restructuring anything. Where a role card, this skill, or any other file disagrees with `spec/index.md`, the spec wins — flag the drift rather than propagating it.
-
-## Orientation
-
-| File | Role |
+| Path | Role |
 |---|---|
-| `spec/index.md` | The governing specification. |
-| `spec/maturity-model.md` | The shared five-level maturity scale. |
-| `spec/oxford-spelling.md` | The canonical locale's spelling contract. |
-| `STYLE_GUIDE.md` | Prose and formatting contract. |
-| `AGENTS.md` + `AGENTS/*.md` | Full operating instructions and per-role briefs (researcher, topic-author, reviewer, reference-editor). |
-| `_sources/research-notes.md` | Verified research grounding, per topic. |
-| `tasks.md` | Live build checklist — update in the same change as the work. |
+| `spec/index.md` | Governing spec: layout (s2), topic template (s3), manifest (s4), locales and peer ids (s4a), citation rules (s6), consistency (s7), definition of done (s8), gates (s10), renumbering (s11). |
+| `spec/maturity-model.md`, `spec/oxford-spelling.md` | Shared maturity scale; canonical spelling contract. |
+| `AGENTS.md`, `CLAUDE.md`, `AGENTS/` | Agent rules (CLAUDE.md is a pointer) and four role cards: researcher, topic-author, reviewer, reference-editor. |
+| `STYLE_GUIDE.md`, `GLOSSARY.md`, `INDEX.md`, `README.md` | Style contract and reference matter; README holds the table of contents. |
+| `plan.md`, `tasks.md` | Phased plan and live checklist; update tasks.md in the same change as the work. |
+| `_sources/research-notes.md` | Research grounding; verify sources before citing. |
+| `locales/<locale>/topics/<NN-NN-slug>/{index.md,.locale-peer-id}` | The content. Canonical locale is `en-gb-oxendict`. |
+| `bin/` | `check`, `build-llms`, `publish`, plus locale helpers vendored from `sixarm/locale-help` (`locale-peer-id`, `grep-locale-peer-id`, `slug-case`, `markdown-read-to-headline`). |
+| `tools/gen_sitemap.py`, `sitemap.xml`, `sitemaps/` | Sitemap and hreflang generation. |
+| `public-value-guide.github.io/` | Site folder, pushed to its own repo by `bin/publish`. |
+| `skills/` | These two skills. |
 
-## Hard rules
+## Commands
 
-1. Never invent sources, URLs, statistics, or quotations. Verify every Wikipedia link live before citing it (5–12 per topic, each also in `## References`).
-2. Follow the 13-section topic template exactly: bold thesis; `## Why this matters in public value`; `## Core concepts`; `## Best practices` (8–12 items); `## Questions to discuss with your team` (**exactly six**); `## In practice: a public value example` (fictional, no real named institution); `## Four sector lenses` (Local government, National government, Social sector and nonprofit, Multilateral and international, in that order); `## Common failure modes`; `## Maturity model` (five columns, 3–5 rows); `## Checklist` (6–12 items); `## Key sources`; `## References`.
-3. One writer per file. Fan out across distinct topics only.
-4. A change that adds/renames/renumbers a topic or term updates `README.md`, `GLOSSARY.md`, and `INDEX.md` in the same change.
-5. Cross-references carry topic number and title, never a bare number.
-6. Oxford spelling in `en-gb-oxendict`; other locales per `spec/index.md` §4a; acronyms expanded per topic; ~3,000–3,500 words of substantive prose.
-7. `.locale-peer-id` files are immutable once assigned — a translation reuses its source topic's id exactly.
+```sh
+bin/check            # offline gates: locale names, completeness, structure, peer ids, cross-ref titles
+bin/check --links    # also resolves every Wikipedia slug (network; CI runs it weekly)
+bin/build-llms       # regenerate llms.txt and llms.json; commit them, never hand-edit
+bin/publish --dry-run   # subtree-split the site folder to the site repo (SITE_REMOTE overrides the target)
+```
 
-## Common tasks
+CI (`.github/workflows/check.yml`) runs `bin/check` and fails if `bin/build-llms`
+leaves a diff; `publish-site.yml` deploys the site. Run `bin/check` and
+`bin/build-llms` before every commit.
 
-- **Write a topic** — follow `AGENTS/topic-author.md` in full.
-- **Review a topic** — follow `AGENTS/reviewer.md`, running all four gates (structural, link, source, consistency); report findings, don't rewrite.
-- **Localize a topic** — follow the "Workflow for localizing a topic" section of `AGENTS.md`: adapt (don't retranslate) for `en-gb`/`en-us`/`en-001`; fully translate, preserving the 13-section structure, for `cy-gb`/`cy-001`, flagging uncertain technical terms for human review.
-- **Update glossary/index** — follow `AGENTS/reference-editor.md`; never update one of `GLOSSARY.md`/`INDEX.md`/`README.md` without checking the other two.
-- **Renumber topics** — follow `spec/index.md` §11 exactly; this repository is git-tracked, so commit before any bulk rename.
+## Hard rules (AGENTS.md, spec s6-s8)
 
-## Exit criteria for any change
+1. Never invent sources, URLs, statistics, or quotations; describe unverifiable figures qualitatively.
+2. Verify every Wikipedia link resolves; 5-12 per topic, each also in `## References`.
+3. Keep the 13-section template exactly: exactly six discussion questions, four sector lenses in fixed order, 8-12 best practices, 3-5 maturity rows, 6-12 checklist items.
+4. One writer per file; work serially (AGENTS.md says no subagents or fan-outs here).
+5. Adding or renaming a term or topic updates `README.md`, `GLOSSARY.md`, and `INDEX.md` together.
+6. Cross-references carry number and title, never a bare number.
+7. `.locale-peer-id` files are immutable; a translation reuses its source topic's id.
+8. Fictional worked examples only; no real named institution.
+9. About 3,000-3,500 words of substantive prose per topic, reached by depth.
 
-Self-check against `spec/index.md` §8 (definition of done) before reporting a topic or a localization complete.
+## Workflows
+
+- **New topic:** spec s3-s6, research notes, draft in `en-gb-oxendict`, register terms, tick `tasks.md`, review against the s10 gates, only then localize.
+- **Localize:** `en-gb`, `en-us`, `en-001` adapt spelling and formats; other locales translate fully while preserving all 13 sections. Write only `index.md`; never touch `.locale-peer-id`. Flag uncertain terms for human review.
+- **Renumber:** highest risk. Follow spec s11: commit first, one old-to-new slug table, two-phase rename, remap every locale, rebuild README, rerun the gate.
+- **Add a locale:** follow spec s4a naming (`<lang>-<region>`), scaffold every topic directory with the matching peer id, then register it on the site.
+
+## Pitfalls
+
+- AGENTS.md still says "60 locales" while `locales/` has 94 directories; trust the filesystem and the s4a table, and fix the doc when touching it.
+- After parallel work, verify what reached disk before re-running.
+- The checkout may be on a non-main branch from another session; check `git branch` before committing.
