@@ -222,6 +222,7 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `gu-in` | ગુજરાતી (ભારત) — Gujarati (India), an identical copy of `gu-001` for readers in India. |
 | `ha-ng` | Hausa (Najeriya) — Hausa (Nigeria), an identical copy of `ha-001` for readers in Nigeria. |
 | `kn-in` | ಕನ್ನಡ (ಭಾರತ) — Kannada (India), an identical copy of `kn-001` for readers in India. |
+| `ur-pk` | اردو (پاکستان) — Urdu (Pakistan), an identical copy of `ur-001` for readers in Pakistan. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
