@@ -144,7 +144,8 @@ export const LOCALES: Locale[] = [
   { slug: 'nl-be', label: "Nederlands - België" },
   { slug: 'fa-ir', label: "فارسی - ایران" },
   { slug: 'gu-in', label: "ગુજરાતી - ભારત" },
-  { slug: 'ha-ng', label: "Hausa - Najeriya" }
+  { slug: 'ha-ng', label: "Hausa - Najeriya" },
+  { slug: 'kn-in', label: "ಕನ್ನಡ - ಭಾರತ" }
 ];
 
 /**
@@ -934,6 +935,7 @@ PART_TRANSLATIONS['nl-be'] = PART_TRANSLATIONS['nl-001'];
 PART_TRANSLATIONS['fa-ir'] = PART_TRANSLATIONS['fa-001'];
 PART_TRANSLATIONS['gu-in'] = PART_TRANSLATIONS['gu-001'];
 PART_TRANSLATIONS['ha-ng'] = PART_TRANSLATIONS['ha-001'];
+PART_TRANSLATIONS['kn-in'] = PART_TRANSLATIONS['kn-001'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

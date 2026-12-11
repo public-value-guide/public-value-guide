@@ -484,6 +484,11 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Jagorar aiki mai amfani na mafi kyawun ayyuka wajen ƙirƙirar darajar jama'a a gwamnati da fannin zamantakewa.",
   "intro": "An rubuta wannan jagora ne don mutanen da ke jagorantar ƙungiyoyin gwamnati da na fannin zamantakewa: shugabannin hukumomi, shugabannin ƙananan hukumomi, daraktocin ƙungiyoyi masu zaman kansu marasa riba, da shugabannin manufofi, dijital, kuɗi da gudanarwa da ke yi musu hidima. Yana amfani da ka'idar darajar jama'a, tun daga alwatika ta dabaru ta Mark Moore zuwa gaba, a kan shawarwari na aiki cikin batutuwa 33 cikakku kowanne da kansa.",
   "translations": "Fassarori: "
+ },
+ "kn-in": {
+  "tagline": "ಸರ್ಕಾರ ಮತ್ತು ಸಾಮಾಜಿಕ ಕ್ಷೇತ್ರದಲ್ಲಿ ಸಾರ್ವಜನಿಕ ಮೌಲ್ಯವನ್ನು ಸೃಷ್ಟಿಸಲು ಅತ್ಯುತ್ತಮ ಪದ್ಧತಿಗಳ ಪ್ರಾಯೋಗಿಕ ಕೈಪಿಡಿ.",
+  "intro": "ಈ ಮಾರ್ಗದರ್ಶಿಯು ಸಾರ್ವಜನಿಕ ಮತ್ತು ಸಾಮಾಜಿಕ ಕ್ಷೇತ್ರದ ಸಂಸ್ಥೆಗಳನ್ನು ಮುನ್ನಡೆಸುವವರಿಗಾಗಿ ಇದೆ: ಸಂಸ್ಥೆಗಳ ಮುಖ್ಯಸ್ಥರು, ಸ್ಥಳೀಯ ಸರ್ಕಾರದ ನಾಯಕರು, ಲಾಭರಹಿತ ಸಂಸ್ಥೆಗಳ ನಿರ್ದೇಶಕರು, ಮತ್ತು ಅವರಿಗೆ ಸೇವೆ ಸಲ್ಲಿಸುವ ನೀತಿ, ಡಿಜಿಟಲ್, ಹಣಕಾಸು ಮತ್ತು ಕಾರ್ಯಾಚರಣೆ ನಾಯಕರು. ಮಾರ್ಕ್ ಮೂರ್ ಅವರ ಕಾರ್ಯತಂತ್ರದ ತ್ರಿಕೋನದಿಂದ ಮುಂದಕ್ಕೆ ಸಾರ್ವಜನಿಕ ಮೌಲ್ಯ ಸಿದ್ಧಾಂತವನ್ನು, 33 ಸ್ವಯಂಪೂರ್ಣ ವಿಷಯಗಳಲ್ಲಿ ಪ್ರಾಯೋಗಿಕ ನಿರ್ಧಾರಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ.",
+  "translations": "ಅನುವಾದಗಳು: "
  }
 };
 
@@ -584,5 +589,6 @@ export const ENDONYMS: Record<string, string> = {
  "nl-be": "Nederlands - België",
  "fa-ir": "فارسی - ایران",
  "gu-in": "ગુજરાતી - ભારત",
- "ha-ng": "Hausa - Najeriya"
+ "ha-ng": "Hausa - Najeriya",
+ "kn-in": "ಕನ್ನಡ - ಭಾರತ"
 };
