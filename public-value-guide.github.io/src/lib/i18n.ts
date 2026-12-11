@@ -2522,7 +2522,8 @@ const STRINGS: Record<string, UiStrings> = {
   'kn-001': knUi,
   'fr-be': fr001,
   'fr-lu': fr001,
-  'nl-be': nl001
+  'nl-be': nl001,
+  'fa-ir': faUi
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */

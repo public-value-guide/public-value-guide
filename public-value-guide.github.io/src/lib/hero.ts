@@ -469,6 +469,11 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Een praktisch handboek met beste praktijken voor het creëren van publieke waarde bij de overheid en in de sociale sector.",
   "intro": "Deze gids is bedoeld voor de mensen die organisaties in de publieke en sociale sector leiden: directeuren van uitvoeringsorganisaties, bestuurders van lokale overheden, directeuren van non-profitorganisaties en de leiders op het gebied van beleid, digitaal, financiën en uitvoering die hen bijstaan. Zij past de theorie van publieke waarde, te beginnen bij de strategische driehoek van Mark Moore, toe op praktische beslissingen in 33 zelfstandige onderwerpen.",
   "translations": "Vertalingen: "
+ },
+ "fa-ir": {
+  "tagline": "راهنمایی عملی از بهترین روش‌ها برای آفرینش ارزش عمومی در دولت و بخش اجتماعی.",
+  "intro": "این راهنما برای کسانی است که سازمان‌های عمومی و بخش اجتماعی را رهبری می‌کنند: رؤسای نهادهای دولتی، رهبران حکومت‌های محلی، مدیران سازمان‌های غیرانتفاعی، و مدیران سیاست‌گذاری، دیجیتال، مالی و عملیات که در کنار آنان کار می‌کنند. این راهنما نظریهٔ ارزش عمومی، از مثلث راهبردی مارک مور به بعد، را در ۳۳ موضوع مستقل بر تصمیم‌های عملی به کار می‌بندد.",
+  "translations": "ترجمه‌ها: "
  }
 };
 
@@ -566,5 +571,6 @@ export const ENDONYMS: Record<string, string> = {
  "kn-001": "ಕನ್ನಡ",
  "fr-be": "Français - Belgique",
  "fr-lu": "Français - Luxembourg",
- "nl-be": "Nederlands - België"
+ "nl-be": "Nederlands - België",
+ "fa-ir": "فارسی - ایران"
 };
