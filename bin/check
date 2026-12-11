@@ -71,7 +71,7 @@ locales = sorted(x for x in os.listdir(L) if os.path.isdir(f"{L}/{x}"))
 
 # locale directory names: <language>-<region>[-<variant>] (spec §4a)
 for loc in locales:
-    if not re.fullmatch(r"[a-z]{2}-(?:[a-z]{2}|\d{3})(?:-[a-z]{5,8})?", loc):
+    if not re.fullmatch(r"[a-z]{2,3}-(?:[a-z]{2}|\d{3})(?:-[a-z]{5,8})?", loc):
         fail(f"locales/{loc}: directory name is not <language>-<region> (spec §4a)")
 
 # completeness + peer ids

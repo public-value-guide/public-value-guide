@@ -146,7 +146,9 @@ export const LOCALES: Locale[] = [
   { slug: 'gu-in', label: "ગુજરાતી - ભારત" },
   { slug: 'ha-ng', label: "Hausa - Najeriya" },
   { slug: 'kn-in', label: "ಕನ್ನಡ - ಭಾರತ" },
-  { slug: 'ur-pk', label: "اردو - پاکستان" }
+  { slug: 'ur-pk', label: "اردو - پاکستان" },
+  { slug: 'bho-in', label: "भोजपुरी - भारत" },
+  { slug: 'bho-001', label: "भोजपुरी" }
 ];
 
 /**
@@ -938,6 +940,14 @@ PART_TRANSLATIONS['gu-in'] = PART_TRANSLATIONS['gu-001'];
 PART_TRANSLATIONS['ha-ng'] = PART_TRANSLATIONS['ha-001'];
 PART_TRANSLATIONS['kn-in'] = PART_TRANSLATIONS['kn-001'];
 PART_TRANSLATIONS['ur-pk'] = PART_TRANSLATIONS['ur-001'];
+PART_TRANSLATIONS['bho-in'] = {
+  1: { title: 'नींव', tagline: 'सार्वजनिक मूल्य बाजार मूल्य भा खाली लोकतांत्रिक जनादेश से काहे अलग बा, आ ओकरा के समझावे वाला मॉडल' },
+  2: { title: 'मूल्यांकन आ साक्ष्य', tagline: 'विश्लेषक के औजार पेटी: परिणाम आँकल, मामला बनावल, दावा परखल' },
+  3: { title: 'प्रणाली, शासन आ प्राथमिकता', tagline: 'सार्वजनिक आ सामाजिक-क्षेत्र संस्था कइसे ढाँचागत, पइसा पावेली आ जवाबदेह बनावल जाली' },
+  4: { title: 'वैश्विक आ सामाजिक मुद्दा', tagline: 'एक संस्था से आगे सार्वजनिक मूल्य: व्यवहार, भरोसा, धरती आ सार्वजनिक संवाद' },
+  5: { title: 'डिजिटल, सॉफ्टवेयर आ प्रौद्योगिकी', tagline: 'प्रौद्योगिकी के सार्वजनिक मूल्य: डिजिटल सरकार, एआई, सॉफ्टवेयर, डेटा आ साइबर सुरक्षा' }
+};
+PART_TRANSLATIONS['bho-001'] = PART_TRANSLATIONS['bho-in'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

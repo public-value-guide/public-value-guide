@@ -2428,6 +2428,61 @@ const knUi: UiStrings = {
   }
 };
 
+const bhoIn: UiStrings = {
+  siteTitle: 'सार्वजनिक मूल्य मार्गदर्शिका',
+  skipToContent: 'मुख्य सामग्री पर जाईं',
+  nav: { contents: 'विषय-सूची', glossary: 'शब्दावली', index: 'अनुक्रमणिका', source: 'स्रोत' },
+  breadcrumb: { home: 'मुख्य पन्ना', contents: 'विषय-सूची' },
+  picker: { theme: 'थीम', locale: 'भाषा', textSize: 'पाठ के आकार', share: 'साझा करीं',
+    search: 'खोजीं',
+    searchInput: 'मार्गदर्शिका में खोजीं',
+    searchSubmit: 'खोज भेजीं'
+  },
+  share: {
+    emailLink: 'ईमेल से लिंक भेजीं',
+    shareOnLinkedIn: 'LinkedIn पर साझा करीं',
+    shareOnReddit: 'Reddit पर साझा करीं',
+    shareOnBluesky: 'Bluesky पर साझा करीं',
+    shareOnMastodon: 'Mastodon पर साझा करीं',
+    copyLink: 'लिंक कॉपी करीं',
+    copied: 'कॉपी हो गइल!',
+    copyFailed: 'कॉपी ना भइल — एकर बदले पता पट्टी से कॉपी करीं'
+  },
+  contents: {
+    pageTitle: 'विषय-सूची',
+    lead: 'हर विषय अपने में पूरा बा। सार्वजनिक मूल्य के पाठ्यक्रम के रूप में शुरू से आखिर तक पढ़ीं, भा सीधे ओह विषय पर जाईं जे रउआ सामने के फैसला से मेल खाला।',
+    readingIn: (label) => `रउआ ${label} में पढ़ रहल बानी। ऊपर के चुनाव से भाषा बदलीं।`,
+    frontMatter: 'शुरुआती सामग्री',
+    part: (n) => `भाग ${n}`,
+    reference: 'संदर्भ'
+  },
+  topic: {
+    topicEyebrow: (n) => `विषय ${n}`,
+    paginationLabel: 'विषय',
+    onThisPage: 'एह पन्ना पर',
+    previous: 'पिछला',
+    next: 'अगिला'
+  },
+  links: { label: 'लिंक', skills: 'एआई कौशल', llms: 'एआई एजेंट खातिर (llms.txt)', issues: 'समस्या बताईं' },
+  results: {
+    label: 'खोज नतीजा',
+    heading: (q) => `खोज: ${q}`,
+    searching: 'खोजल जा रहल बा…',
+    none: (q) => `“${q}” खातिर कवनो नतीजा ना मिलल।`,
+    browse: 'विषय-सूची देखीं',
+    failed: 'खोज सूचकांक लोड ना हो सकल।',
+    count: (n, more) => `${n}${more ? '+' : ''} नतीजा`,
+    button: 'खोजीं'
+  },
+  footer: {
+    tagline:
+      'सरकार आ सामाजिक क्षेत्र में सार्वजनिक मूल्य बनावे के सर्वोत्तम अभ्यास के एगो व्यावहारिक पुस्तिका, पूरा दुनिया के दायरा में।',
+    sourceAndContributions: 'स्रोत आ योगदान:',
+    builtWith: 'एकरा से बनल',
+    ledBy: 'अगुआई:'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -2527,7 +2582,9 @@ const STRINGS: Record<string, UiStrings> = {
   'gu-in': guUi,
   'ha-ng': haUi,
   'kn-in': knUi,
-  'ur-pk': ur001
+  'ur-pk': ur001,
+  'bho-in': bhoIn,
+  'bho-001': bhoIn
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */
