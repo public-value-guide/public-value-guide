@@ -150,7 +150,9 @@ export const LOCALES: Locale[] = [
   { slug: 'bho-in', label: "भोजपुरी - भारत" },
   { slug: 'bho-001', label: "भोजपुरी" },
   { slug: 'lb-lu', label: "Lëtzebuergesch - Lëtzebuerg" },
-  { slug: 'lb-001', label: "Lëtzebuergesch" }
+  { slug: 'lb-001', label: "Lëtzebuergesch" },
+  { slug: 'lt-lt', label: "Lietuvių - Lietuva" },
+  { slug: 'lt-001', label: "Lietuvių" }
 ];
 
 /**
@@ -958,6 +960,14 @@ PART_TRANSLATIONS['lb-lu'] = {
   5: { title: 'Digital, Software an Technologie', tagline: 'Den ëffentleche Wäert vun der Technologie: digital Verwaltung, KI, Software, Daten a Cybersécherheet' }
 };
 PART_TRANSLATIONS['lb-001'] = PART_TRANSLATIONS['lb-lu'];
+PART_TRANSLATIONS['lt-lt'] = {
+  1: { title: 'Pagrindai', tagline: 'Kuo viešoji vertė skiriasi nuo rinkos vertės ar vien demokratinio mandato ir kokie modeliai ją paaiškina' },
+  2: { title: 'Vertinimas ir įrodymai', tagline: 'Analitiko įrankiai: matuoti rezultatus, pagrįsti sprendimą, tikrinti teiginius' },
+  3: { title: 'Sistemos, valdysena ir prioritetai', tagline: 'Kaip viešojo ir socialinio sektoriaus organizacijos sutvarkytos, finansuojamos ir šaukiamos atsakyti' },
+  4: { title: 'Pasauliniai ir visuomenės klausimai', tagline: 'Viešoji vertė už vienos organizacijos ribų: elgsena, pasitikėjimas, planeta ir viešasis pokalbis' },
+  5: { title: 'Skaitmena, programinė įranga ir technologijos', tagline: 'Technologijų viešoji vertė: skaitmeninė valdžia, DI, programinė įranga, duomenys ir kibernetinis saugumas' }
+};
+PART_TRANSLATIONS['lt-001'] = PART_TRANSLATIONS['lt-lt'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

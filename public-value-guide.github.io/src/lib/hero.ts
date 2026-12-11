@@ -514,6 +514,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "E praktesche Guide zu de beschte Praktike fir ëffentleche Wäert an der Regierung an am Sozialsecteur ze schafen.",
   "intro": "Dëse Guide ass fir d’Leit, déi Organisatioune vum ëffentlechen a soziale Secteur féieren: Agenceleeder, Verantwortlech vun der Gemeng, Direktere vun Associatiounen ouni Gewënnzweck an déi Politik-, Digital-, Finanz- a Betribsverantwortlech, déi mat hinne schaffen. Ugefaang beim strateegeschen Dräieck vum Mark Moore wennt en d’Theorie vum ëffentleche Wäert iwwer 33 onofhängeg Themen op praktesch Decisiounen un.",
   "translations": "Iwwersetzungen: "
+ },
+ "lt-lt": {
+  "tagline": "Praktinis vadovas apie geriausią viešosios vertės kūrimo praktiką valdžioje ir socialiniame sektoriuje.",
+  "intro": "Šis vadovas skirtas žmonėms, vadovaujantiems viešojo ir socialinio sektoriaus organizacijoms: agentūrų vadovams, savivaldybių pareigūnams, ne pelno organizacijų direktoriams ir su jais dirbantiems politikos, skaitmenos, finansų bei veiklos vadovams. Pradėdamas nuo Marko Moore'o strateginio trikampio, jis viešosios vertės teoriją 33 savarankiškose temose pritaiko praktiniams sprendimams.",
+  "translations": "Vertimai: "
+ },
+ "lt-001": {
+  "tagline": "Praktinis vadovas apie geriausią viešosios vertės kūrimo praktiką valdžioje ir socialiniame sektoriuje.",
+  "intro": "Šis vadovas skirtas žmonėms, vadovaujantiems viešojo ir socialinio sektoriaus organizacijoms: agentūrų vadovams, savivaldybių pareigūnams, ne pelno organizacijų direktoriams ir su jais dirbantiems politikos, skaitmenos, finansų bei veiklos vadovams. Pradėdamas nuo Marko Moore'o strateginio trikampio, jis viešosios vertės teoriją 33 savarankiškose temose pritaiko praktiniams sprendimams.",
+  "translations": "Vertimai: "
  }
 };
 
@@ -620,5 +630,7 @@ export const ENDONYMS: Record<string, string> = {
  "bho-in": "भोजपुरी (भारत)",
  "bho-001": "भोजपुरी",
  "lb-lu": "Lëtzebuergesch (Lëtzebuerg)",
- "lb-001": "Lëtzebuergesch"
+ "lb-001": "Lëtzebuergesch",
+ "lt-lt": "Lietuvių (Lietuva)",
+ "lt-001": "Lietuvių"
 };

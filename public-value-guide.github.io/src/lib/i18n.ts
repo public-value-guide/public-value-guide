@@ -2538,6 +2538,61 @@ const lbLu: UiStrings = {
   }
 };
 
+const ltLt: UiStrings = {
+  siteTitle: 'Viešosios vertės vadovas',
+  skipToContent: 'Pereiti prie pagrindinio turinio',
+  nav: { contents: 'Turinys', glossary: 'Žodynėlis', index: 'Rodyklė', source: 'Šaltinis' },
+  breadcrumb: { home: 'Pradžia', contents: 'Turinys' },
+  picker: { theme: 'Apipavidalinimas', locale: 'Kalba', textSize: 'Teksto dydis', share: 'Dalytis',
+    search: 'Paieška',
+    searchInput: 'Ieškoti vadove',
+    searchSubmit: 'Vykdyti paiešką'
+  },
+  share: {
+    emailLink: 'Siųsti nuorodą el. paštu',
+    shareOnLinkedIn: 'Dalytis LinkedIn',
+    shareOnReddit: 'Dalytis Reddit',
+    shareOnBluesky: 'Dalytis Bluesky',
+    shareOnMastodon: 'Dalytis Mastodon',
+    copyLink: 'Kopijuoti nuorodą',
+    copied: 'Nukopijuota!',
+    copyFailed: 'Nukopijuoti nepavyko — nukopijuokite adresą iš adreso juostos'
+  },
+  contents: {
+    pageTitle: 'Turinys',
+    lead: 'Kiekviena tema savarankiška. Skaitykite nuo pradžios iki galo kaip viešosios vertės kursą arba eikite tiesiai prie temos, atitinkančios jūsų laukiantį sprendimą.',
+    readingIn: (label) => `Skaitote lokalę ${label}. Kalbą pakeiskite parinkikliu puslapio viršuje.`,
+    frontMatter: 'Įžanginė dalis',
+    part: (n) => `${n} dalis`,
+    reference: 'Informacija'
+  },
+  topic: {
+    topicEyebrow: (n) => `Tema ${n}`,
+    paginationLabel: 'Temos',
+    onThisPage: 'Šiame puslapyje',
+    previous: 'Ankstesnė',
+    next: 'Kita'
+  },
+  links: { label: 'Nuorodos', skills: 'DI įgūdžiai', llms: 'DI agentams (llms.txt)', issues: 'Pranešti apie problemą' },
+  results: {
+    label: 'Paieškos rezultatai',
+    heading: (q) => `Paieška: ${q}`,
+    searching: 'Ieškoma…',
+    none: (q) => `Pagal „${q}“ nieko nerasta.`,
+    browse: 'Naršyti turinį',
+    failed: 'Nepavyko įkelti paieškos rodyklės.',
+    count: (n, more) => `Rezultatų: ${n}${more ? '+' : ''}`,
+    button: 'Ieškoti'
+  },
+  footer: {
+    tagline:
+      'Praktinis vadovas apie geriausią viešosios vertės kūrimo praktiką valdžioje ir socialiniame sektoriuje, žvelgiant į visą pasaulį.',
+    sourceAndContributions: 'Šaltinis ir indėliai:',
+    builtWith: 'Sukurta naudojant',
+    ledBy: 'Vadovauja:'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -2641,7 +2696,9 @@ const STRINGS: Record<string, UiStrings> = {
   'bho-in': bhoIn,
   'bho-001': bhoIn,
   'lb-lu': lbLu,
-  'lb-001': lbLu
+  'lb-001': lbLu,
+  'lt-lt': ltLt,
+  'lt-001': ltLt
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */
