@@ -534,6 +534,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Praktisks ceļvedis par labāko praksi publiskās vērtības radīšanā valdībā un sociālajā sektorā.",
   "intro": "Šis ceļvedis ir paredzēts cilvēkiem, kas vada publiskā un sociālā sektora organizācijas: aģentūru vadītājiem, pašvaldību amatpersonām, bezpeļņas organizāciju direktoriem un ar viņiem strādājošajiem politikas, digitālās, finanšu un darbības jomas vadītājiem. Sākot ar Marka Mūra stratēģisko trīsstūri, tas publiskās vērtības teoriju 33 patstāvīgās tēmās piemēro praktiskiem lēmumiem.",
   "translations": "Tulkojumi: "
+ },
+ "mr-in": {
+  "tagline": "शासन आणि सामाजिक क्षेत्रात सार्वजनिक मूल्य निर्माण करण्याच्या सर्वोत्तम पद्धतींचे व्यावहारिक मार्गदर्शक.",
+  "intro": "हे मार्गदर्शक सार्वजनिक आणि सामाजिक क्षेत्रातील संस्थांचे नेतृत्व करणाऱ्यांसाठी आहे: संस्थाप्रमुख, स्थानिक स्वराज्य अधिकारी, ना-नफा संस्थांचे संचालक आणि त्यांच्यासोबत काम करणारे धोरण, डिजिटल, वित्त व कार्यचालन क्षेत्रातील नेते. मार्क मूर यांच्या धोरणात्मक त्रिकोणापासून सुरुवात करून ते सार्वजनिक मूल्याचा सिद्धांत 33 स्वतंत्र विषयांत व्यावहारिक निर्णयांना लागू करते.",
+  "translations": "भाषांतरे: "
+ },
+ "mr-001": {
+  "tagline": "शासन आणि सामाजिक क्षेत्रात सार्वजनिक मूल्य निर्माण करण्याच्या सर्वोत्तम पद्धतींचे व्यावहारिक मार्गदर्शक.",
+  "intro": "हे मार्गदर्शक सार्वजनिक आणि सामाजिक क्षेत्रातील संस्थांचे नेतृत्व करणाऱ्यांसाठी आहे: संस्थाप्रमुख, स्थानिक स्वराज्य अधिकारी, ना-नफा संस्थांचे संचालक आणि त्यांच्यासोबत काम करणारे धोरण, डिजिटल, वित्त व कार्यचालन क्षेत्रातील नेते. मार्क मूर यांच्या धोरणात्मक त्रिकोणापासून सुरुवात करून ते सार्वजनिक मूल्याचा सिद्धांत 33 स्वतंत्र विषयांत व्यावहारिक निर्णयांना लागू करते.",
+  "translations": "भाषांतरे: "
  }
 };
 
@@ -644,5 +654,7 @@ export const ENDONYMS: Record<string, string> = {
  "lt-lt": "Lietuvių (Lietuva)",
  "lt-001": "Lietuvių",
  "lv-lv": "Latviešu (Latvija)",
- "lv-001": "Latviešu"
+ "lv-001": "Latviešu",
+ "mr-in": "मराठी (भारत)",
+ "mr-001": "मराठी"
 };

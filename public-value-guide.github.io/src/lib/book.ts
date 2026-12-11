@@ -154,7 +154,9 @@ export const LOCALES: Locale[] = [
   { slug: 'lt-lt', label: "Lietuvių - Lietuva" },
   { slug: 'lt-001', label: "Lietuvių" },
   { slug: 'lv-lv', label: "Latviešu - Latvija" },
-  { slug: 'lv-001', label: "Latviešu" }
+  { slug: 'lv-001', label: "Latviešu" },
+  { slug: 'mr-in', label: "मराठी - भारत" },
+  { slug: 'mr-001', label: "मराठी" }
 ];
 
 /**
@@ -978,6 +980,14 @@ PART_TRANSLATIONS['lv-lv'] = {
   5: { title: 'Digitālā joma, programmatūra un tehnoloģijas', tagline: 'Tehnoloģiju publiskā vērtība: digitālā pārvalde, MI, programmatūra, dati un kiberdrošība' }
 };
 PART_TRANSLATIONS['lv-001'] = PART_TRANSLATIONS['lv-lv'];
+PART_TRANSLATIONS['mr-in'] = {
+  1: { title: 'पायाभूत संकल्पना', tagline: 'बाजार मूल्य वा निव्वळ लोकशाही जनादेशापेक्षा सार्वजनिक मूल्य कशामुळे वेगळे, आणि ते स्पष्ट करणारी प्रतिमाने' },
+  2: { title: 'मापन आणि पुरावा', tagline: 'विश्लेषकाची साधने: निष्पत्ती मोजा, निर्णयाचे समर्थन करा, दावा तपासा' },
+  3: { title: 'व्यवस्था, शासन आणि प्राधान्यक्रम', tagline: 'सार्वजनिक व सामाजिक क्षेत्र संस्था कशा रचलेल्या, निधीबद्ध आणि उत्तरदायी' },
+  4: { title: 'जागतिक आणि सामाजिक प्रश्न', tagline: 'एका संस्थेपलीकडील सार्वजनिक मूल्य: वर्तन, विश्वास, पृथ्वी आणि सार्वजनिक संवाद' },
+  5: { title: 'डिजिटल, सॉफ्टवेअर आणि तंत्रज्ञान', tagline: 'तंत्रज्ञानाचे सार्वजनिक मूल्य: डिजिटल सरकार, कृत्रिम बुद्धिमत्ता, सॉफ्टवेअर, डेटा आणि सायबर सुरक्षा' }
+};
+PART_TRANSLATIONS['mr-001'] = PART_TRANSLATIONS['mr-in'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

@@ -231,6 +231,8 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `lt-001` | Lietuvių — Lithuanian (World), currently an identical copy of `lt-lt`. |
 | `lv-lv` | Latviešu (Latvija) — Latvian (Latvia), using the standard orthography and Latvian public-administration terminology conventions. |
 | `lv-001` | Latviešu — Latvian (World), currently an identical copy of `lv-lv`. |
+| `mr-in` | मराठी (भारत) — Marathi (India), using the Devanagari script and Indian public-administration terminology conventions. |
+| `mr-001` | मराठी — Marathi (World), currently an identical copy of `mr-in`. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
@@ -261,6 +263,8 @@ Luxembourgish translation caveat: topic content and directory slugs in `lb-lu` a
 Lithuanian translation caveat: topic content and directory slugs in `lt-lt` and `lt-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Lithuanian-language editor familiar with public-administration terminology, particularly for cases and agreement in fixed topic titles and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Lithuanian renderings.
 
 Latvian translation caveat: topic content and directory slugs in `lv-lv` and `lv-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Latvian-language editor familiar with public-administration terminology, particularly for cases and agreement in fixed topic titles and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Latvian renderings.
+
+Marathi translation caveat: topic content and directory slugs in `mr-in` and `mr-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Marathi-language editor familiar with public-administration terminology, particularly for agreement and case forms in fixed topic titles and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Marathi renderings.
 
 French translation caveat: topic content and directory slugs in `fr-001` are AI-drafted, using neutral/international French vocabulary and grammar (formal "vous", avoiding France-, Belgium-, Switzerland-, Quebec-, or West-Africa-specific idiom) rather than any single national variant. Public-facing or funded use should have them reviewed by a professional French-language editor familiar with public-administration terminology across the Francophone world.
 

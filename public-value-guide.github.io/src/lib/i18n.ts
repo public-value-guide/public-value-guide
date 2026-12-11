@@ -2648,6 +2648,61 @@ const lvLv: UiStrings = {
   }
 };
 
+const mrIn: UiStrings = {
+  siteTitle: 'सार्वजनिक मूल्य मार्गदर्शक',
+  skipToContent: 'मुख्य मजकुराकडे जा',
+  nav: { contents: 'अनुक्रमणिका', glossary: 'शब्दकोश', index: 'निर्देशसूची', source: 'स्रोत' },
+  breadcrumb: { home: 'मुख्यपृष्ठ', contents: 'अनुक्रमणिका' },
+  picker: { theme: 'थीम', locale: 'भाषा', textSize: 'अक्षराचा आकार', share: 'शेअर करा',
+    search: 'शोध',
+    searchInput: 'मार्गदर्शकात शोधा',
+    searchSubmit: 'शोध सुरू करा'
+  },
+  share: {
+    emailLink: 'दुवा ईमेलने पाठवा',
+    shareOnLinkedIn: 'LinkedIn वर शेअर करा',
+    shareOnReddit: 'Reddit वर शेअर करा',
+    shareOnBluesky: 'Bluesky वर शेअर करा',
+    shareOnMastodon: 'Mastodon वर शेअर करा',
+    copyLink: 'दुवा कॉपी करा',
+    copied: 'कॉपी झाला!',
+    copyFailed: 'कॉपी करता आले नाही — पत्ता पट्टीतून पत्ता कॉपी करा'
+  },
+  contents: {
+    pageTitle: 'अनुक्रमणिका',
+    lead: 'प्रत्येक विषय स्वतंत्र आहे. सार्वजनिक मूल्याचा अभ्यासक्रम म्हणून सुरुवातीपासून शेवटापर्यंत वाचा, किंवा तुमच्यासमोरील निर्णयाशी जुळणाऱ्या विषयाकडे थेट जा.',
+    readingIn: (label) => `तुम्ही ${label} आवृत्ती वाचत आहात. भाषा बदलण्यासाठी पानाच्या वरील पर्याय वापरा.`,
+    frontMatter: 'प्रारंभिक भाग',
+    part: (n) => `भाग ${n}`,
+    reference: 'संदर्भ'
+  },
+  topic: {
+    topicEyebrow: (n) => `विषय ${n}`,
+    paginationLabel: 'विषय',
+    onThisPage: 'या पानावर',
+    previous: 'मागील',
+    next: 'पुढील'
+  },
+  links: { label: 'दुवे', skills: 'AI कौशल्ये', llms: 'AI एजंटसाठी (llms.txt)', issues: 'समस्या कळवा' },
+  results: {
+    label: 'शोध निकाल',
+    heading: (q) => `शोध: ${q}`,
+    searching: 'शोधत आहे…',
+    none: (q) => `“${q}” साठी काहीही आढळले नाही.`,
+    browse: 'अनुक्रमणिका पाहा',
+    failed: 'शोध निर्देशिका लोड करता आली नाही.',
+    count: (n, more) => `निकाल: ${n}${more ? '+' : ''}`,
+    button: 'शोधा'
+  },
+  footer: {
+    tagline:
+      'शासन आणि सामाजिक क्षेत्रात सार्वजनिक मूल्य निर्माण करण्याच्या सर्वोत्तम पद्धतींचे व्यावहारिक, जागतिक दृष्टीचे मार्गदर्शक.',
+    sourceAndContributions: 'स्रोत आणि योगदान:',
+    builtWith: 'यावर बांधलेले',
+    ledBy: 'नेतृत्व:'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -2755,7 +2810,9 @@ const STRINGS: Record<string, UiStrings> = {
   'lt-lt': ltLt,
   'lt-001': ltLt,
   'lv-lv': lvLv,
-  'lv-001': lvLv
+  'lv-001': lvLv,
+  'mr-in': mrIn,
+  'mr-001': mrIn
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */
