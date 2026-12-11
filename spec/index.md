@@ -225,6 +225,8 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `ur-pk` | اردو (پاکستان) — Urdu (Pakistan), an identical copy of `ur-001` for readers in Pakistan. |
 | `bho-in` | भोजपुरी (भारत) — Bhojpuri (India), in Devanagari script, using Indian public-administration terminology conventions. |
 | `bho-001` | भोजपुरी — Bhojpuri (World), currently an identical copy of `bho-in`. |
+| `lb-lu` | Lëtzebuergesch (Lëtzebuerg) — Luxembourgish (Luxembourg), using the official orthography and Luxembourg public-administration terminology conventions; directory slugs are lowercase ASCII-folded Luxembourgish; the topics directory is `themen`. |
+| `lb-001` | Lëtzebuergesch — Luxembourgish (World), currently an identical copy of `lb-lu`. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
@@ -249,6 +251,8 @@ Arabic translation caveat: topic content and directory slugs in `ar-001` are AI-
 Hindi translation caveat: topic content and directory slugs in `hi-in` are AI-drafted, in Hindi using Indian public-administration terminology conventions. Public-facing or funded use should have them reviewed by a professional Hindi-language editor familiar with public-administration terminology in India, particularly for technical terms that are more commonly left in English or rendered with a Sanskritized coinage in official Indian usage.
 
 Bhojpuri translation caveat: topic content and directory slugs in `bho-in` and `bho-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Bhojpuri-language editor familiar with public-administration terminology.
+
+Luxembourgish translation caveat: topic content and directory slugs in `lb-lu` and `lb-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Luxembourgish-language editor familiar with public-administration terminology, particularly for orthography (including the Eifel rule) and for technical terms that official usage in Luxembourg often takes from French or German.
 
 French translation caveat: topic content and directory slugs in `fr-001` are AI-drafted, using neutral/international French vocabulary and grammar (formal "vous", avoiding France-, Belgium-, Switzerland-, Quebec-, or West-Africa-specific idiom) rather than any single national variant. Public-facing or funded use should have them reviewed by a professional French-language editor familiar with public-administration terminology across the Francophone world.
 

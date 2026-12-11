@@ -148,7 +148,9 @@ export const LOCALES: Locale[] = [
   { slug: 'kn-in', label: "ಕನ್ನಡ - ಭಾರತ" },
   { slug: 'ur-pk', label: "اردو - پاکستان" },
   { slug: 'bho-in', label: "भोजपुरी - भारत" },
-  { slug: 'bho-001', label: "भोजपुरी" }
+  { slug: 'bho-001', label: "भोजपुरी" },
+  { slug: 'lb-lu', label: "Lëtzebuergesch - Lëtzebuerg" },
+  { slug: 'lb-001', label: "Lëtzebuergesch" }
 ];
 
 /**
@@ -948,6 +950,14 @@ PART_TRANSLATIONS['bho-in'] = {
   5: { title: 'डिजिटल, सॉफ्टवेयर आ प्रौद्योगिकी', tagline: 'प्रौद्योगिकी के सार्वजनिक मूल्य: डिजिटल सरकार, एआई, सॉफ्टवेयर, डेटा आ साइबर सुरक्षा' }
 };
 PART_TRANSLATIONS['bho-001'] = PART_TRANSLATIONS['bho-in'];
+PART_TRANSLATIONS['lb-lu'] = {
+  1: { title: 'Grondlagen', tagline: 'Firwat den ëffentleche Wäert sech vum Maartwäert oder vum blousse demokratesche Mandat ënnerscheet, a wéi eng Modeller en erkläeren' },
+  2: { title: 'Evaluatioun a Beweiser', tagline: 'De Wierkzeugkëscht vum Analyst: Resultater moossen, de Fall opbauen, d’Behaaptunge préiwen' },
+  3: { title: 'Systemer, Gouvernance a Prioritéiten', tagline: 'Wéi Organisatioune vum ëffentlechen a soziale Secteur opgebaut, finanzéiert a rechenschaftspflichteg gemaach ginn' },
+  4: { title: 'Global a gesellschaftlech Froen', tagline: 'Ëffentleche Wäert iwwer eng eenzeg Organisatioun eraus: Verhalen, Vertrauen, de Planéit an déi ëffentlech Debatt' },
+  5: { title: 'Digital, Software an Technologie', tagline: 'Den ëffentleche Wäert vun der Technologie: digital Verwaltung, KI, Software, Daten a Cybersécherheet' }
+};
+PART_TRANSLATIONS['lb-001'] = PART_TRANSLATIONS['lb-lu'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

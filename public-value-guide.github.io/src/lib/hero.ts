@@ -504,6 +504,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "सरकार आ सामाजिक क्षेत्र में सार्वजनिक मूल्य बनावे के सर्वोत्तम अभ्यास के एगो व्यावहारिक पुस्तिका।",
   "intro": "ई मार्गदर्शिका सार्वजनिक आ सामाजिक क्षेत्र के संस्था के अगुआई करे वाला लोग खातिर बा: एजेंसी प्रमुख, स्थानीय सरकार के नेता, गैर-लाभकारी संस्था के निदेशक, आ उनकर साथ देवे वाला नीति, डिजिटल, वित्त आ संचालन के नेता। ई मार्क मूर के रणनीतिक त्रिकोण से शुरू करके सार्वजनिक मूल्य सिद्धांत के 33 स्वतंत्र विषय में व्यावहारिक फैसला पर लागू करेले।",
   "translations": "अनुवाद: "
+ },
+ "lb-lu": {
+  "tagline": "E praktesche Guide zu de beschte Praktike fir ëffentleche Wäert an der Regierung an am Sozialsecteur ze schafen.",
+  "intro": "Dëse Guide ass fir d’Leit, déi Organisatioune vum ëffentlechen a soziale Secteur féieren: Agenceleeder, Verantwortlech vun der Gemeng, Direktere vun Associatiounen ouni Gewënnzweck an déi Politik-, Digital-, Finanz- a Betribsverantwortlech, déi mat hinne schaffen. Ugefaang beim strateegeschen Dräieck vum Mark Moore wennt en d’Theorie vum ëffentleche Wäert iwwer 33 onofhängeg Themen op praktesch Decisiounen un.",
+  "translations": "Iwwersetzungen: "
+ },
+ "lb-001": {
+  "tagline": "E praktesche Guide zu de beschte Praktike fir ëffentleche Wäert an der Regierung an am Sozialsecteur ze schafen.",
+  "intro": "Dëse Guide ass fir d’Leit, déi Organisatioune vum ëffentlechen a soziale Secteur féieren: Agenceleeder, Verantwortlech vun der Gemeng, Direktere vun Associatiounen ouni Gewënnzweck an déi Politik-, Digital-, Finanz- a Betribsverantwortlech, déi mat hinne schaffen. Ugefaang beim strateegeschen Dräieck vum Mark Moore wennt en d’Theorie vum ëffentleche Wäert iwwer 33 onofhängeg Themen op praktesch Decisiounen un.",
+  "translations": "Iwwersetzungen: "
  }
 };
 
@@ -608,5 +618,7 @@ export const ENDONYMS: Record<string, string> = {
  "kn-in": "ಕನ್ನಡ - ಭಾರತ",
  "ur-pk": "اردو - پاکستان",
  "bho-in": "भोजपुरी (भारत)",
- "bho-001": "भोजपुरी"
+ "bho-001": "भोजपुरी",
+ "lb-lu": "Lëtzebuergesch (Lëtzebuerg)",
+ "lb-001": "Lëtzebuergesch"
 };

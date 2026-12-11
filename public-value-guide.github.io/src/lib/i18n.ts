@@ -2483,6 +2483,61 @@ const bhoIn: UiStrings = {
   }
 };
 
+const lbLu: UiStrings = {
+  siteTitle: 'Guide zum ëffentleche Wäert',
+  skipToContent: 'Direkt bei den Haaptinhalt',
+  nav: { contents: 'Inhalt', glossary: 'Glossar', index: 'Register', source: 'Quell' },
+  breadcrumb: { home: 'Haaptsäit', contents: 'Inhalt' },
+  picker: { theme: 'Design', locale: 'Sprooch', textSize: 'Schrëftgréisst', share: 'Deelen',
+    search: 'Sichen',
+    searchInput: 'Am Guide sichen',
+    searchSubmit: 'Sich ofschécken'
+  },
+  share: {
+    emailLink: 'Link per E-Mail schécken',
+    shareOnLinkedIn: 'Op LinkedIn deelen',
+    shareOnReddit: 'Op Reddit deelen',
+    shareOnBluesky: 'Op Bluesky deelen',
+    shareOnMastodon: 'Op Mastodon deelen',
+    copyLink: 'Link kopéieren',
+    copied: 'Kopéiert!',
+    copyFailed: 'Kopéiere gescheitert — kopéiert d’Adress aus der Adresszeil'
+  },
+  contents: {
+    pageTitle: 'Inhalt',
+    lead: 'All Thema steet fir sech. Liest vun Ufank bis Enn als Cours iwwer den ëffentleche Wäert, oder gitt direkt bei dat Thema, dat zu der Decisioun passt, virun där Dir stitt.',
+    readingIn: (label) => `Dir liest op ${label}. Wiesselt d’Sprooch iwwer de Wieler am Kapp vun der Säit.`,
+    frontMatter: 'Virwuert',
+    part: (n) => `Deel ${n}`,
+    reference: 'Referenz'
+  },
+  topic: {
+    topicEyebrow: (n) => `Thema ${n}`,
+    paginationLabel: 'Themen',
+    onThisPage: 'Op dëser Säit',
+    previous: 'Virdrun',
+    next: 'Nächst'
+  },
+  links: { label: 'Linken', skills: 'KI-Skills', llms: 'Fir KI-Agenten (llms.txt)', issues: 'E Problem mellen' },
+  results: {
+    label: 'Sichresultater',
+    heading: (q) => `Sich: ${q}`,
+    searching: 'Gëtt gesicht…',
+    none: (q) => `Keng Resultater fir „${q}“.`,
+    browse: 'Den Inhalt duerchkucken',
+    failed: 'De Sichindex konnt net gelueden ginn.',
+    count: (n, more) => `${n}${more ? '+' : ''} Resultater`,
+    button: 'Sichen'
+  },
+  footer: {
+    tagline:
+      'E praktesche Guide zu de beschte Praktike fir ëffentleche Wäert an der Regierung an am Sozialsecteur ze schafen, mat weltwäitem Bléck.',
+    sourceAndContributions: 'Quell a Bäiträg:',
+    builtWith: 'Gebaut mat',
+    ledBy: 'Geleet vun:'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -2584,7 +2639,9 @@ const STRINGS: Record<string, UiStrings> = {
   'kn-in': knUi,
   'ur-pk': ur001,
   'bho-in': bhoIn,
-  'bho-001': bhoIn
+  'bho-001': bhoIn,
+  'lb-lu': lbLu,
+  'lb-001': lbLu
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */
