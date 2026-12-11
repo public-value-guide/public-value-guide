@@ -2593,6 +2593,61 @@ const ltLt: UiStrings = {
   }
 };
 
+const lvLv: UiStrings = {
+  siteTitle: 'Publiskās vērtības ceļvedis',
+  skipToContent: 'Pāriet uz galveno saturu',
+  nav: { contents: 'Saturs', glossary: 'Glosārijs', index: 'Rādītājs', source: 'Avots' },
+  breadcrumb: { home: 'Sākums', contents: 'Saturs' },
+  picker: { theme: 'Noformējums', locale: 'Valoda', textSize: 'Teksta lielums', share: 'Dalīties',
+    search: 'Meklēšana',
+    searchInput: 'Meklēt ceļvedī',
+    searchSubmit: 'Veikt meklēšanu'
+  },
+  share: {
+    emailLink: 'Sūtīt saiti pa e-pastu',
+    shareOnLinkedIn: 'Dalīties LinkedIn',
+    shareOnReddit: 'Dalīties Reddit',
+    shareOnBluesky: 'Dalīties Bluesky',
+    shareOnMastodon: 'Dalīties Mastodon',
+    copyLink: 'Kopēt saiti',
+    copied: 'Nokopēts!',
+    copyFailed: 'Neizdevās nokopēt — nokopējiet adresi no adreses joslas'
+  },
+  contents: {
+    pageTitle: 'Saturs',
+    lead: 'Katra tēma ir patstāvīga. Lasiet no sākuma līdz beigām kā publiskās vērtības kursu vai ejiet tieši pie tēmas, kas atbilst jūsu priekšā esošajam lēmumam.',
+    readingIn: (label) => `Jūs lasāt lokalizāciju ${label}. Valodu mainiet ar izvēlni lapas augšā.`,
+    frontMatter: 'Ievaddaļa',
+    part: (n) => `${n}. daļa`,
+    reference: 'Uzziņas'
+  },
+  topic: {
+    topicEyebrow: (n) => `Tēma ${n}`,
+    paginationLabel: 'Tēmas',
+    onThisPage: 'Šajā lapā',
+    previous: 'Iepriekšējā',
+    next: 'Nākamā'
+  },
+  links: { label: 'Saites', skills: 'MI prasmes', llms: 'MI aģentiem (llms.txt)', issues: 'Ziņot par problēmu' },
+  results: {
+    label: 'Meklēšanas rezultāti',
+    heading: (q) => `Meklēšana: ${q}`,
+    searching: 'Meklē…',
+    none: (q) => `Pēc „${q}“ nekas netika atrasts.`,
+    browse: 'Pārlūkot saturu',
+    failed: 'Neizdevās ielādēt meklēšanas indeksu.',
+    count: (n, more) => `Rezultāti: ${n}${more ? '+' : ''}`,
+    button: 'Meklēt'
+  },
+  footer: {
+    tagline:
+      'Praktisks ceļvedis par labāko praksi publiskās vērtības radīšanā valdībā un sociālajā sektorā, ar skatu uz visu pasauli.',
+    sourceAndContributions: 'Avots un ieguldījumi:',
+    builtWith: 'Veidots ar',
+    ledBy: 'Vada:'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -2698,7 +2753,9 @@ const STRINGS: Record<string, UiStrings> = {
   'lb-lu': lbLu,
   'lb-001': lbLu,
   'lt-lt': ltLt,
-  'lt-001': ltLt
+  'lt-001': ltLt,
+  'lv-lv': lvLv,
+  'lv-001': lvLv
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */

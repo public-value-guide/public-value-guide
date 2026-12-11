@@ -152,7 +152,9 @@ export const LOCALES: Locale[] = [
   { slug: 'lb-lu', label: "Lëtzebuergesch - Lëtzebuerg" },
   { slug: 'lb-001', label: "Lëtzebuergesch" },
   { slug: 'lt-lt', label: "Lietuvių - Lietuva" },
-  { slug: 'lt-001', label: "Lietuvių" }
+  { slug: 'lt-001', label: "Lietuvių" },
+  { slug: 'lv-lv', label: "Latviešu - Latvija" },
+  { slug: 'lv-001', label: "Latviešu" }
 ];
 
 /**
@@ -968,6 +970,14 @@ PART_TRANSLATIONS['lt-lt'] = {
   5: { title: 'Skaitmena, programinė įranga ir technologijos', tagline: 'Technologijų viešoji vertė: skaitmeninė valdžia, DI, programinė įranga, duomenys ir kibernetinis saugumas' }
 };
 PART_TRANSLATIONS['lt-001'] = PART_TRANSLATIONS['lt-lt'];
+PART_TRANSLATIONS['lv-lv'] = {
+  1: { title: 'Pamati', tagline: 'Ar ko publiskā vērtība atšķiras no tirgus vērtības vai tīra demokrātiska mandāta un kādi modeļi to skaidro' },
+  2: { title: 'Mērīšana un pierādījumi', tagline: 'Analītiķa instrumenti: mērīt rezultātus, pamatot lēmumu, pārbaudīt apgalvojumus' },
+  3: { title: 'Sistēmas, pārvaldība un prioritātes', tagline: 'Kā publiskā un sociālā sektora organizācijas ir uzbūvētas, finansētas un sauktas pie atbildības' },
+  4: { title: 'Globālie un sabiedrības jautājumi', tagline: 'Publiskā vērtība ārpus vienas organizācijas: uzvedība, uzticēšanās, planēta un publiskā saruna' },
+  5: { title: 'Digitālā joma, programmatūra un tehnoloģijas', tagline: 'Tehnoloģiju publiskā vērtība: digitālā pārvalde, MI, programmatūra, dati un kiberdrošība' }
+};
+PART_TRANSLATIONS['lv-001'] = PART_TRANSLATIONS['lv-lv'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

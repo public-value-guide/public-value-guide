@@ -229,6 +229,8 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `lb-001` | Lëtzebuergesch — Luxembourgish (World), currently an identical copy of `lb-lu`. |
 | `lt-lt` | Lietuvių (Lietuva) — Lithuanian (Lithuania), using the standard orthography and Lithuanian public-administration terminology conventions. |
 | `lt-001` | Lietuvių — Lithuanian (World), currently an identical copy of `lt-lt`. |
+| `lv-lv` | Latviešu (Latvija) — Latvian (Latvia), using the standard orthography and Latvian public-administration terminology conventions. |
+| `lv-001` | Latviešu — Latvian (World), currently an identical copy of `lv-lv`. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
@@ -257,6 +259,8 @@ Bhojpuri translation caveat: topic content and directory slugs in `bho-in` and `
 Luxembourgish translation caveat: topic content and directory slugs in `lb-lu` and `lb-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Luxembourgish-language editor familiar with public-administration terminology, particularly for orthography (including the Eifel rule) and for technical terms that official usage in Luxembourg often takes from French or German.
 
 Lithuanian translation caveat: topic content and directory slugs in `lt-lt` and `lt-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Lithuanian-language editor familiar with public-administration terminology, particularly for cases and agreement in fixed topic titles and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Lithuanian renderings.
+
+Latvian translation caveat: topic content and directory slugs in `lv-lv` and `lv-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Latvian-language editor familiar with public-administration terminology, particularly for cases and agreement in fixed topic titles and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Latvian renderings.
 
 French translation caveat: topic content and directory slugs in `fr-001` are AI-drafted, using neutral/international French vocabulary and grammar (formal "vous", avoiding France-, Belgium-, Switzerland-, Quebec-, or West-Africa-specific idiom) rather than any single national variant. Public-facing or funded use should have them reviewed by a professional French-language editor familiar with public-administration terminology across the Francophone world.
 

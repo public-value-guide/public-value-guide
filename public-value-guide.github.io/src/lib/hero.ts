@@ -524,6 +524,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Praktinis vadovas apie geriausią viešosios vertės kūrimo praktiką valdžioje ir socialiniame sektoriuje.",
   "intro": "Šis vadovas skirtas žmonėms, vadovaujantiems viešojo ir socialinio sektoriaus organizacijoms: agentūrų vadovams, savivaldybių pareigūnams, ne pelno organizacijų direktoriams ir su jais dirbantiems politikos, skaitmenos, finansų bei veiklos vadovams. Pradėdamas nuo Marko Moore'o strateginio trikampio, jis viešosios vertės teoriją 33 savarankiškose temose pritaiko praktiniams sprendimams.",
   "translations": "Vertimai: "
+ },
+ "lv-lv": {
+  "tagline": "Praktisks ceļvedis par labāko praksi publiskās vērtības radīšanā valdībā un sociālajā sektorā.",
+  "intro": "Šis ceļvedis ir paredzēts cilvēkiem, kas vada publiskā un sociālā sektora organizācijas: aģentūru vadītājiem, pašvaldību amatpersonām, bezpeļņas organizāciju direktoriem un ar viņiem strādājošajiem politikas, digitālās, finanšu un darbības jomas vadītājiem. Sākot ar Marka Mūra stratēģisko trīsstūri, tas publiskās vērtības teoriju 33 patstāvīgās tēmās piemēro praktiskiem lēmumiem.",
+  "translations": "Tulkojumi: "
+ },
+ "lv-001": {
+  "tagline": "Praktisks ceļvedis par labāko praksi publiskās vērtības radīšanā valdībā un sociālajā sektorā.",
+  "intro": "Šis ceļvedis ir paredzēts cilvēkiem, kas vada publiskā un sociālā sektora organizācijas: aģentūru vadītājiem, pašvaldību amatpersonām, bezpeļņas organizāciju direktoriem un ar viņiem strādājošajiem politikas, digitālās, finanšu un darbības jomas vadītājiem. Sākot ar Marka Mūra stratēģisko trīsstūri, tas publiskās vērtības teoriju 33 patstāvīgās tēmās piemēro praktiskiem lēmumiem.",
+  "translations": "Tulkojumi: "
  }
 };
 
@@ -632,5 +642,7 @@ export const ENDONYMS: Record<string, string> = {
  "lb-lu": "Lëtzebuergesch (Lëtzebuerg)",
  "lb-001": "Lëtzebuergesch",
  "lt-lt": "Lietuvių (Lietuva)",
- "lt-001": "Lietuvių"
+ "lt-001": "Lietuvių",
+ "lv-lv": "Latviešu (Latvija)",
+ "lv-001": "Latviešu"
 };
