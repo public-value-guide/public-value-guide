@@ -235,6 +235,7 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `mr-001` | मराठी — Marathi (World), currently an identical copy of `mr-in`. |
 | `mt-mt` | Malti (Malta) — Maltese (Malta), following Maltese public-administration terminology conventions. |
 | `mt-001` | Malti — Maltese (World), currently an identical copy of `mt-mt`. |
+| `pa-001` | ਪੰਜਾਬੀ (ਵਿਸ਼ਵ) — Punjabi (World), standard Punjabi in Gurmukhi script in a formal register with neutral public-administration terminology; directory slugs are in Gurmukhi script; headings and cross-reference numbers use ASCII digits. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
@@ -269,6 +270,8 @@ Latvian translation caveat: topic content and directory slugs in `lv-lv` and `lv
 Marathi translation caveat: topic content and directory slugs in `mr-in` and `mr-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Marathi-language editor familiar with public-administration terminology, particularly for agreement and case forms in fixed topic titles and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Marathi renderings.
 
 Maltese translation caveat: topic content and directory slugs in `mt-mt` and `mt-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Maltese-language editor familiar with public-administration terminology, particularly for orthography (the letters ċ, ġ, ħ and ż, the article and its assimilation, and the use of English loanwords) and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Maltese renderings.
+
+Punjabi translation caveat: topic content and directory slugs in `pa-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Punjabi-language editor familiar with public-administration terminology, particularly for Gurmukhi orthography and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Punjabi renderings.
 
 French translation caveat: topic content and directory slugs in `fr-001` are AI-drafted, using neutral/international French vocabulary and grammar (formal "vous", avoiding France-, Belgium-, Switzerland-, Quebec-, or West-Africa-specific idiom) rather than any single national variant. Public-facing or funded use should have them reviewed by a professional French-language editor familiar with public-administration terminology across the Francophone world.
 

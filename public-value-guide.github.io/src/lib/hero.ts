@@ -554,6 +554,11 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Gwida prattika għall-aħjar prattiki fil-ħolqien tal-valur pubbliku fil-gvern u fis-settur soċjali.",
   "intro": "Din il-gwida hija għal min imexxi organizzazzjonijiet tas-setturi pubbliċi u soċjali: kapijiet ta' organizzazzjonijiet, uffiċjali tal-gvern lokali, diretturi ta' organizzazzjonijiet mhux għall-profitt, u l-mexxejja tal-politika, tad-diġitali, tal-finanzi u tal-operat li jaħdmu magħhom. Tibda mit-trijangolu strateġiku ta' Mark Moore u tapplika t-teorija tal-valur pubbliku għal deċiżjonijiet prattiċi fi 33 suġġett awtonomu.",
   "translations": "Traduzzjonijiet: "
+ },
+ "pa-001": {
+  "tagline": "ਸਰਕਾਰ ਅਤੇ ਸਮਾਜਿਕ ਖੇਤਰ ਵਿੱਚ ਜਨਤਕ ਮੁੱਲ ਸਿਰਜਣ ਦੇ ਉੱਤਮ ਅਭਿਆਸਾਂ ਲਈ ਵਿਵਹਾਰਕ ਗਾਈਡ।",
+  "intro": "ਇਹ ਗਾਈਡ ਜਨਤਕ ਅਤੇ ਸਮਾਜਿਕ ਖੇਤਰ ਦੇ ਸੰਗਠਨਾਂ ਨੂੰ ਚਲਾਉਣ ਵਾਲਿਆਂ ਲਈ ਹੈ: ਸੰਗਠਨ ਮੁਖੀ, ਸਥਾਨਕ ਸਰਕਾਰ ਦੇ ਅਧਿਕਾਰੀ, ਗੈਰ-ਮੁਨਾਫ਼ਾ ਨਿਰਦੇਸ਼ਕ, ਅਤੇ ਉਨ੍ਹਾਂ ਨਾਲ ਕੰਮ ਕਰਨ ਵਾਲੇ ਨੀਤੀ, ਡਿਜੀਟਲ, ਵਿੱਤ ਅਤੇ ਸੰਚਾਲਨ ਦੇ ਆਗੂ। ਇਹ Mark Moore ਦੇ ਰਣਨੀਤਕ ਤਿਕੋਣ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਜਨਤਕ ਮੁੱਲ ਸਿਧਾਂਤ ਨੂੰ 33 ਸੁਤੰਤਰ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਵਿਵਹਾਰਕ ਫ਼ੈਸਲਿਆਂ ਤੇ ਲਾਗੂ ਕਰਦੀ ਹੈ।",
+  "translations": "ਅਨੁਵਾਦ: "
  }
 };
 
@@ -668,5 +673,6 @@ export const ENDONYMS: Record<string, string> = {
  "mr-in": "मराठी (भारत)",
  "mr-001": "मराठी",
  "mt-mt": "Malti (Malta)",
- "mt-001": "Malti"
+ "mt-001": "Malti",
+ "pa-001": "ਪੰਜਾਬੀ"
 };

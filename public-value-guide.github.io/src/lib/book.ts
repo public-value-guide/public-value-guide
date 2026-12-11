@@ -158,7 +158,8 @@ export const LOCALES: Locale[] = [
   { slug: 'mr-in', label: "मराठी - भारत" },
   { slug: 'mr-001', label: "मराठी" },
   { slug: 'mt-mt', label: "Malti - Malta" },
-  { slug: 'mt-001', label: "Malti" }
+  { slug: 'mt-001', label: "Malti" },
+  { slug: 'pa-001', label: "ਪੰਜਾਬੀ" }
 ];
 
 /**
@@ -998,6 +999,13 @@ PART_TRANSLATIONS['mt-mt'] = {
   5: { title: 'Diġitali, Software u Teknoloġija', tagline: 'Il-valur pubbliku tat-teknoloġija: il-gvern diġitali, l-IA, is-software, id-data u ċ-ċibersigurtà' }
 };
 PART_TRANSLATIONS['mt-001'] = PART_TRANSLATIONS['mt-mt'];
+PART_TRANSLATIONS['pa-001'] = {
+  1: { title: 'ਬੁਨਿਆਦੀ ਸੰਕਲਪ', tagline: 'ਜਨਤਕ ਮੁੱਲ ਨੂੰ ਬਾਜ਼ਾਰ ਮੁੱਲ ਜਾਂ ਸਿਰਫ਼ ਲੋਕਤੰਤਰੀ ਫ਼ਤਵੇ ਤੋਂ ਕੀ ਵੱਖਰਾ ਕਰਦਾ ਹੈ, ਅਤੇ ਇਸ ਨੂੰ ਸਮਝਾਉਣ ਵਾਲੇ ਮਾਡਲ' },
+  2: { title: 'ਮਾਪ ਅਤੇ ਸਬੂਤ', tagline: 'ਵਿਸ਼ਲੇਸ਼ਕ ਦੇ ਸਾਧਨ: ਨਤੀਜੇ ਮਾਪੋ, ਫ਼ੈਸਲਿਆਂ ਨੂੰ ਜਾਇਜ਼ ਠਹਿਰਾਓ, ਦਾਅਵਿਆਂ ਨੂੰ ਪਰਖੋ' },
+  3: { title: 'ਪ੍ਰਣਾਲੀਆਂ, ਸ਼ਾਸਨ ਅਤੇ ਤਰਜੀਹਾਂ', tagline: 'ਜਨਤਕ ਅਤੇ ਸਮਾਜਿਕ ਖੇਤਰ ਦੇ ਸੰਗਠਨ ਕਿਵੇਂ ਢਾਂਚਾਬੱਧ, ਫੰਡ ਅਤੇ ਜਵਾਬਦੇਹ ਹੁੰਦੇ ਹਨ' },
+  4: { title: 'ਵਿਸ਼ਵ-ਵਿਆਪੀ ਅਤੇ ਸਮਾਜਿਕ ਮੁੱਦੇ', tagline: 'ਇੱਕ ਸੰਗਠਨ ਤੋਂ ਪਰ੍ਹੇ ਜਨਤਕ ਮੁੱਲ: ਵਿਵਹਾਰ, ਭਰੋਸਾ, ਧਰਤੀ ਅਤੇ ਜਨਤਕ ਵਿਚਾਰ-ਵਟਾਂਦਰਾ' },
+  5: { title: 'ਡਿਜੀਟਲ, ਸਾਫਟਵੇਅਰ ਅਤੇ ਤਕਨਾਲੋਜੀ', tagline: 'ਤਕਨਾਲੋਜੀ ਦਾ ਜਨਤਕ ਮੁੱਲ: ਡਿਜੀਟਲ ਸਰਕਾਰ, ਏ.ਆਈ., ਸਾਫਟਵੇਅਰ, ਡਾਟਾ ਅਤੇ ਸਾਈਬਰ ਸੁਰੱਖਿਆ' }
+};
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

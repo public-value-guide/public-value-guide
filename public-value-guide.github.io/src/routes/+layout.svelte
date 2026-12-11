@@ -53,6 +53,22 @@
   const t = $derived(ui(chromeLocale));
 
   /**
+   * The cross-locale topic slug map is large (hundreds of KB), so it is not
+   * embedded in every page. It is one static file, fetched the first time a
+   * reader switches language on a topic page.
+   */
+  let slugMapPromise: Promise<Record<string, Record<string, string>>> | undefined;
+  function loadSlugMap(): Promise<Record<string, Record<string, string>>> {
+    slugMapPromise ??= fetch('/locale-slugs.json')
+      .then((r) => (r.ok ? r.json() : {}))
+      .catch(() => {
+        slugMapPromise = undefined;
+        return {};
+      });
+    return slugMapPromise;
+  }
+
+  /**
    * Where switching to `newLocale` should go from the page showing now.
    *
    * A topic page jumps to the *same topic* in the new locale via the
@@ -61,11 +77,11 @@
    * locale's contents page, since locale-neutral pages (home, glossary,
    * index) have no per-locale equivalent to jump to.
    */
-  function targetPathForLocale(newLocale: string): string {
+  async function targetPathForLocale(newLocale: string): Promise<string> {
     const topicMatch = page.url.pathname.match(/^\/[^/]+\/topics\/([^/]+)\/?$/);
     if (topicMatch && page.data?.ref) {
       const key: string = page.data.ref.number || `front:${page.data.ref.slug}`;
-      const mapped = page.data.localeSlugMap?.[key]?.[newLocale];
+      const mapped = (await loadSlugMap())[key]?.[newLocale];
       if (mapped) return `/${newLocale}/topics/${mapped}/`;
     }
     return `/${newLocale}/contents/`;
@@ -80,7 +96,7 @@
    */
   let readyToNavigate = false;
 
-  function handleLocaleChange(newLocale: string): void {
+  async function handleLocaleChange(newLocale: string): Promise<void> {
     pickerLocale = newLocale;
     if (!readyToNavigate) {
       readyToNavigate = true;
@@ -88,7 +104,7 @@
     }
     // Already showing this locale, so there is nowhere to go.
     if (newLocale === currentLocale) return;
-    const target = targetPathForLocale(newLocale);
+    const target = await targetPathForLocale(newLocale);
     if (target !== page.url.pathname) goto(target);
   }
 

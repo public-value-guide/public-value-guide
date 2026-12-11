@@ -2758,6 +2758,60 @@ const mtMt: UiStrings = {
   }
 };
 
+const pa001: UiStrings = {
+  siteTitle: 'ਜਨਤਕ ਮੁੱਲ ਗਾਈਡ',
+  skipToContent: 'ਮੁੱਖ ਸਮੱਗਰੀ ਤੇ ਜਾਓ',
+  nav: { contents: 'ਸੂਚੀ', glossary: 'ਸ਼ਬਦਾਵਲੀ', index: 'ਸੂਚਕ-ਅੰਕ', source: 'ਸਰੋਤ' },
+  breadcrumb: { home: 'ਮੁੱਖ ਪੰਨਾ', contents: 'ਸੂਚੀ' },
+  picker: { theme: 'ਥੀਮ', locale: 'ਭਾਸ਼ਾ', textSize: 'ਅੱਖਰ ਆਕਾਰ', share: 'ਸਾਂਝਾ ਕਰੋ',
+    search: 'ਖੋਜੋ',
+    searchInput: 'ਗਾਈਡ ਵਿੱਚ ਖੋਜੋ',
+    searchSubmit: 'ਖੋਜ ਸ਼ੁਰੂ ਕਰੋ'
+  },
+  share: {
+    emailLink: 'ਲਿੰਕ ਈਮੇਲ ਕਰੋ',
+    shareOnLinkedIn: 'LinkedIn ਤੇ ਸਾਂਝਾ ਕਰੋ',
+    shareOnReddit: 'Reddit ਤੇ ਸਾਂਝਾ ਕਰੋ',
+    shareOnBluesky: 'Bluesky ਤੇ ਸਾਂਝਾ ਕਰੋ',
+    shareOnMastodon: 'Mastodon ਤੇ ਸਾਂਝਾ ਕਰੋ',
+    copyLink: 'ਲਿੰਕ ਕਾਪੀ ਕਰੋ',
+    copied: 'ਕਾਪੀ ਹੋ ਗਿਆ!',
+    copyFailed: 'ਕਾਪੀ ਨਹੀਂ ਹੋ ਸਕਿਆ — ਪਤਾ ਪੱਟੀ ਤੋਂ ਪਤਾ ਕਾਪੀ ਕਰੋ'
+  },
+  contents: {
+    pageTitle: 'ਸੂਚੀ',
+    lead: 'ਹਰ ਵਿਸ਼ਾ ਆਪਣੇ ਆਪ ਵਿੱਚ ਪੜ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਇਸ ਨੂੰ ਜਨਤਕ ਮੁੱਲ ਦੇ ਕੋਰਸ ਵਜੋਂ ਸ਼ੁਰੂ ਤੋਂ ਅੰਤ ਤੱਕ ਪੜ੍ਹੋ, ਜਾਂ ਸਿੱਧੇ ਉਸ ਵਿਸ਼ੇ ਤੇ ਜਾਓ ਜੋ ਤੁਹਾਡੇ ਸਾਹਮਣੇ ਦੇ ਫ਼ੈਸਲੇ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ।',
+    readingIn: (label) => `ਤੁਸੀਂ ${label} ਸੰਸਕਰਣ ਪੜ੍ਹ ਰਹੇ ਹੋ। ਭਾਸ਼ਾ ਬਦਲਣ ਲਈ ਪੰਨੇ ਦੇ ਉੱਪਰ ਦੀ ਚੋਣ ਵਰਤੋ।`,
+    frontMatter: 'ਸ਼ੁਰੂਆਤੀ ਪੰਨੇ',
+    part: (n) => `ਭਾਗ ${n}`,
+    reference: 'ਹਵਾਲਾ'
+  },
+  topic: {
+    topicEyebrow: (n) => `ਵਿਸ਼ਾ ${n}`,
+    paginationLabel: 'ਵਿਸ਼ੇ',
+    onThisPage: 'ਇਸ ਪੰਨੇ ਤੇ',
+    previous: 'ਪਿਛਲਾ',
+    next: 'ਅਗਲਾ'
+  },
+  links: { label: 'ਲਿੰਕ', skills: 'ਏ.ਆਈ. ਸਕਿੱਲਜ਼', llms: 'ਏ.ਆਈ. ਏਜੰਟਾਂ ਲਈ (llms.txt)', issues: 'ਸਮੱਸਿਆ ਦੱਸੋ' },
+  results: {
+    label: 'ਖੋਜ ਨਤੀਜੇ',
+    heading: (q) => `ਖੋਜ: ${q}`,
+    searching: 'ਖੋਜ ਜਾਰੀ ਹੈ…',
+    none: (q) => `“${q}” ਲਈ ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ।`,
+    browse: 'ਸੂਚੀ ਵੇਖੋ',
+    failed: 'ਖੋਜ ਸੂਚਕ-ਅੰਕ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ।',
+    count: (n, more) => `ਨਤੀਜੇ: ${n}${more ? '+' : ''}`,
+    button: 'ਖੋਜੋ'
+  },
+  footer: {
+    tagline: 'ਸਰਕਾਰ ਅਤੇ ਸਮਾਜਿਕ ਖੇਤਰ ਵਿੱਚ ਜਨਤਕ ਮੁੱਲ ਸਿਰਜਣ ਦੇ ਉੱਤਮ ਅਭਿਆਸਾਂ ਲਈ ਵਿਵਹਾਰਕ, ਵਿਸ਼ਵ-ਦ੍ਰਿਸ਼ਟੀ ਵਾਲੀ ਗਾਈਡ।',
+    sourceAndContributions: 'ਸਰੋਤ ਅਤੇ ਯੋਗਦਾਨ:',
+    builtWith: 'ਇਸ ਨਾਲ ਬਣਾਇਆ',
+    ledBy: 'ਅਗਵਾਈ'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -2869,7 +2923,8 @@ const STRINGS: Record<string, UiStrings> = {
   'mr-in': mrIn,
   'mr-001': mrIn,
   'mt-mt': mtMt,
-  'mt-001': mtMt
+  'mt-001': mtMt,
+  'pa-001': pa001
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */
