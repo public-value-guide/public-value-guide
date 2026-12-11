@@ -544,6 +544,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "शासन आणि सामाजिक क्षेत्रात सार्वजनिक मूल्य निर्माण करण्याच्या सर्वोत्तम पद्धतींचे व्यावहारिक मार्गदर्शक.",
   "intro": "हे मार्गदर्शक सार्वजनिक आणि सामाजिक क्षेत्रातील संस्थांचे नेतृत्व करणाऱ्यांसाठी आहे: संस्थाप्रमुख, स्थानिक स्वराज्य अधिकारी, ना-नफा संस्थांचे संचालक आणि त्यांच्यासोबत काम करणारे धोरण, डिजिटल, वित्त व कार्यचालन क्षेत्रातील नेते. मार्क मूर यांच्या धोरणात्मक त्रिकोणापासून सुरुवात करून ते सार्वजनिक मूल्याचा सिद्धांत 33 स्वतंत्र विषयांत व्यावहारिक निर्णयांना लागू करते.",
   "translations": "भाषांतरे: "
+ },
+ "mt-mt": {
+  "tagline": "Gwida prattika għall-aħjar prattiki fil-ħolqien tal-valur pubbliku fil-gvern u fis-settur soċjali.",
+  "intro": "Din il-gwida hija għal min imexxi organizzazzjonijiet tas-setturi pubbliċi u soċjali: kapijiet ta' organizzazzjonijiet, uffiċjali tal-gvern lokali, diretturi ta' organizzazzjonijiet mhux għall-profitt, u l-mexxejja tal-politika, tad-diġitali, tal-finanzi u tal-operat li jaħdmu magħhom. Tibda mit-trijangolu strateġiku ta' Mark Moore u tapplika t-teorija tal-valur pubbliku għal deċiżjonijiet prattiċi fi 33 suġġett awtonomu.",
+  "translations": "Traduzzjonijiet: "
+ },
+ "mt-001": {
+  "tagline": "Gwida prattika għall-aħjar prattiki fil-ħolqien tal-valur pubbliku fil-gvern u fis-settur soċjali.",
+  "intro": "Din il-gwida hija għal min imexxi organizzazzjonijiet tas-setturi pubbliċi u soċjali: kapijiet ta' organizzazzjonijiet, uffiċjali tal-gvern lokali, diretturi ta' organizzazzjonijiet mhux għall-profitt, u l-mexxejja tal-politika, tad-diġitali, tal-finanzi u tal-operat li jaħdmu magħhom. Tibda mit-trijangolu strateġiku ta' Mark Moore u tapplika t-teorija tal-valur pubbliku għal deċiżjonijiet prattiċi fi 33 suġġett awtonomu.",
+  "translations": "Traduzzjonijiet: "
  }
 };
 
@@ -656,5 +666,7 @@ export const ENDONYMS: Record<string, string> = {
  "lv-lv": "Latviešu (Latvija)",
  "lv-001": "Latviešu",
  "mr-in": "मराठी (भारत)",
- "mr-001": "मराठी"
+ "mr-001": "मराठी",
+ "mt-mt": "Malti (Malta)",
+ "mt-001": "Malti"
 };

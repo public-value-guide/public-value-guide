@@ -2703,6 +2703,61 @@ const mrIn: UiStrings = {
   }
 };
 
+const mtMt: UiStrings = {
+  siteTitle: 'Gwida għall-Valur Pubbliku',
+  skipToContent: 'Aqbeż għall-kontenut ewlieni',
+  nav: { contents: 'Werrej', glossary: 'Glossarju', index: 'Indiċi', source: 'Sors' },
+  breadcrumb: { home: 'Paġna ewlenija', contents: 'Werrej' },
+  picker: { theme: 'Tema', locale: 'Lingwa', textSize: 'Daqs tat-test', share: 'Aqsam',
+    search: 'Fittex',
+    searchInput: 'Fittex fil-gwida',
+    searchSubmit: 'Ibda t-tfittxija'
+  },
+  share: {
+    emailLink: 'Ibgħat il-link bl-email',
+    shareOnLinkedIn: 'Aqsam fuq LinkedIn',
+    shareOnReddit: 'Aqsam fuq Reddit',
+    shareOnBluesky: 'Aqsam fuq Bluesky',
+    shareOnMastodon: 'Aqsam fuq Mastodon',
+    copyLink: 'Ikkopja l-link',
+    copied: 'Ikkupjat!',
+    copyFailed: 'Ma stajniex nikkupjaw — ikkopja l-indirizz mill-bar tal-indirizz'
+  },
+  contents: {
+    pageTitle: 'Werrej',
+    lead: 'Kull suġġett jista\' jinqara waħdu. Aqra mill-bidu sal-aħħar bħala kors dwar il-valur pubbliku, jew mur direttament fis-suġġett li jaqbel mad-deċiżjoni li għandek quddiemek.',
+    readingIn: (label) => `Qed taqra l-edizzjoni ${label}. Uża l-għażla fin-naħa ta\' fuq tal-paġna biex tibdel il-lingwa.`,
+    frontMatter: 'Paġni tal-bidu',
+    part: (n) => `Parti ${n}`,
+    reference: 'Referenza'
+  },
+  topic: {
+    topicEyebrow: (n) => `Suġġett ${n}`,
+    paginationLabel: 'Suġġetti',
+    onThisPage: 'F\'din il-paġna',
+    previous: 'Preċedenti',
+    next: 'Li jmiss'
+  },
+  links: { label: 'Links', skills: 'Ħiliet tal-IA', llms: 'Għall-aġenti tal-IA (llms.txt)', issues: 'Irrapporta problema' },
+  results: {
+    label: 'Riżultati tat-tfittxija',
+    heading: (q) => `Tfittxija: ${q}`,
+    searching: 'Qed infittxu…',
+    none: (q) => `Ma nstab xejn għal “${q}”.`,
+    browse: 'Ara l-werrej',
+    failed: 'Ma stajniex ntellgħu l-indiċi tat-tfittxija.',
+    count: (n, more) => `Riżultati: ${n}${more ? '+' : ''}`,
+    button: 'Fittex'
+  },
+  footer: {
+    tagline:
+      'Gwida prattika, b\'perspettiva globali, għall-aħjar prattiki fil-ħolqien tal-valur pubbliku fil-gvern u fis-settur soċjali.',
+    sourceAndContributions: 'Sors u kontribuzzjonijiet:',
+    builtWith: 'Mibni bi',
+    ledBy: 'Immexxi minn'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -2812,7 +2867,9 @@ const STRINGS: Record<string, UiStrings> = {
   'lv-lv': lvLv,
   'lv-001': lvLv,
   'mr-in': mrIn,
-  'mr-001': mrIn
+  'mr-001': mrIn,
+  'mt-mt': mtMt,
+  'mt-001': mtMt
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */

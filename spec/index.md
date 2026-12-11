@@ -233,6 +233,8 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `lv-001` | Latviešu — Latvian (World), currently an identical copy of `lv-lv`. |
 | `mr-in` | मराठी (भारत) — Marathi (India), using the Devanagari script and Indian public-administration terminology conventions. |
 | `mr-001` | मराठी — Marathi (World), currently an identical copy of `mr-in`. |
+| `mt-mt` | Malti (Malta) — Maltese (Malta), following Maltese public-administration terminology conventions. |
+| `mt-001` | Malti — Maltese (World), currently an identical copy of `mt-mt`. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
@@ -265,6 +267,8 @@ Lithuanian translation caveat: topic content and directory slugs in `lt-lt` and 
 Latvian translation caveat: topic content and directory slugs in `lv-lv` and `lv-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Latvian-language editor familiar with public-administration terminology, particularly for cases and agreement in fixed topic titles and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Latvian renderings.
 
 Marathi translation caveat: topic content and directory slugs in `mr-in` and `mr-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Marathi-language editor familiar with public-administration terminology, particularly for agreement and case forms in fixed topic titles and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Marathi renderings.
+
+Maltese translation caveat: topic content and directory slugs in `mt-mt` and `mt-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Maltese-language editor familiar with public-administration terminology, particularly for orthography (the letters ċ, ġ, ħ and ż, the article and its assimilation, and the use of English loanwords) and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Maltese renderings.
 
 French translation caveat: topic content and directory slugs in `fr-001` are AI-drafted, using neutral/international French vocabulary and grammar (formal "vous", avoiding France-, Belgium-, Switzerland-, Quebec-, or West-Africa-specific idiom) rather than any single national variant. Public-facing or funded use should have them reviewed by a professional French-language editor familiar with public-administration terminology across the Francophone world.
 

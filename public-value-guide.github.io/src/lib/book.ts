@@ -156,7 +156,9 @@ export const LOCALES: Locale[] = [
   { slug: 'lv-lv', label: "Latviešu - Latvija" },
   { slug: 'lv-001', label: "Latviešu" },
   { slug: 'mr-in', label: "मराठी - भारत" },
-  { slug: 'mr-001', label: "मराठी" }
+  { slug: 'mr-001', label: "मराठी" },
+  { slug: 'mt-mt', label: "Malti - Malta" },
+  { slug: 'mt-001', label: "Malti" }
 ];
 
 /**
@@ -988,6 +990,14 @@ PART_TRANSLATIONS['mr-in'] = {
   5: { title: 'डिजिटल, सॉफ्टवेअर आणि तंत्रज्ञान', tagline: 'तंत्रज्ञानाचे सार्वजनिक मूल्य: डिजिटल सरकार, कृत्रिम बुद्धिमत्ता, सॉफ्टवेअर, डेटा आणि सायबर सुरक्षा' }
 };
 PART_TRANSLATIONS['mr-001'] = PART_TRANSLATIONS['mr-in'];
+PART_TRANSLATIONS['mt-mt'] = {
+  1: { title: 'Kunċetti Fundamentali', tagline: 'X\'jagħmel il-valur pubbliku differenti mill-valur tas-suq jew minn sempliċi mandat demokratiku, u l-mudelli li jispjegawh' },
+  2: { title: 'Kejl u Evidenza', tagline: 'L-għodda tal-analista: kejjel l-eżiti, iġġustifika d-deċiżjonijiet, ittestja l-pretensjonijiet' },
+  3: { title: 'Sistemi, Governanza u Prijoritajiet', tagline: 'Kif l-organizzazzjonijiet tas-setturi pubbliċi u soċjali huma strutturati, iffinanzjati u miżmuma responsabbli' },
+  4: { title: 'Kwistjonijiet Globali u Soċjali', tagline: 'Il-valur pubbliku lil hinn minn organizzazzjoni waħda: l-imġiba, il-fiduċja, il-pjaneta u d-diskors pubbliku' },
+  5: { title: 'Diġitali, Software u Teknoloġija', tagline: 'Il-valur pubbliku tat-teknoloġija: il-gvern diġitali, l-IA, is-software, id-data u ċ-ċibersigurtà' }
+};
+PART_TRANSLATIONS['mt-001'] = PART_TRANSLATIONS['mt-mt'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {
