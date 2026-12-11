@@ -96,7 +96,7 @@ export const LOCALES: Locale[] = [
   { slug: 'pt-pt', label: 'Português - Portugal' },
   { slug: 'ur-001', label: 'اردو' },
   { slug: 'da-001', label: 'Dansk' },
-  { slug: 'et-ee', label: 'Eesti' },
+  { slug: 'et-ee', label: 'Eesti - Eesti' },
   { slug: 'et-001', label: 'Eesti' },
   { slug: 'fi-fi', label: 'Suomi' },
   { slug: 'fi-001', label: 'Suomi' },
