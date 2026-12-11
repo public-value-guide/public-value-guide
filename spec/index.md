@@ -220,6 +220,7 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `kn-001` | ಕನ್ನಡ (ವಿಶ್ವ) — Kannada (World), standard formal Kannada in Kannada script, avoiding Karnataka-specific administrative idiom where a neutral term exists; directory slugs are in native Kannada script (hyphen-separated, combining marks kept); the topics directory is `ವಿಷಯಗಳು`. AI-assisted and pending native review. |
 | `fa-ir` | فارسی (ایران) — Persian (Iran), an identical copy of `fa-001` for readers in Iran. |
 | `gu-in` | ગુજરાતી (ભારત) — Gujarati (India), an identical copy of `gu-001` for readers in India. |
+| `ha-ng` | Hausa (Najeriya) — Hausa (Nigeria), an identical copy of `ha-001` for readers in Nigeria. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 

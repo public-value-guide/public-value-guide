@@ -479,6 +479,11 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "સરકાર અને સામાજિક ક્ષેત્રમાં જાહેર મૂલ્ય સર્જવા માટેની શ્રેષ્ઠ પદ્ધતિઓની વ્યવહારુ માર્ગદર્શિકા.",
   "intro": "આ માર્ગદર્શિકા જાહેર અને સામાજિક ક્ષેત્રની સંસ્થાઓનું નેતૃત્વ કરનારાઓ માટે છે: એજન્સીના વડાઓ, સ્થાનિક સરકારના નેતાઓ, બિનનફાકારક સંસ્થાઓના નિયામકો, તેમજ તેમને સેવા આપતા નીતિ, ડિજિટલ, નાણાં અને સંચાલન ક્ષેત્રના નેતાઓ. માર્ક મૂરના વ્યૂહાત્મક ત્રિકોણથી શરૂ કરીને, તે જાહેર મૂલ્યના સિદ્ધાંતને 33 સ્વયંપૂર્ણ વિષયોમાં વ્યવહારુ નિર્ણયો પર લાગુ કરે છે.",
   "translations": "અનુવાદો: "
+ },
+ "ha-ng": {
+  "tagline": "Jagorar aiki mai amfani na mafi kyawun ayyuka wajen ƙirƙirar darajar jama'a a gwamnati da fannin zamantakewa.",
+  "intro": "An rubuta wannan jagora ne don mutanen da ke jagorantar ƙungiyoyin gwamnati da na fannin zamantakewa: shugabannin hukumomi, shugabannin ƙananan hukumomi, daraktocin ƙungiyoyi masu zaman kansu marasa riba, da shugabannin manufofi, dijital, kuɗi da gudanarwa da ke yi musu hidima. Yana amfani da ka'idar darajar jama'a, tun daga alwatika ta dabaru ta Mark Moore zuwa gaba, a kan shawarwari na aiki cikin batutuwa 33 cikakku kowanne da kansa.",
+  "translations": "Fassarori: "
  }
 };
 
@@ -578,5 +583,6 @@ export const ENDONYMS: Record<string, string> = {
  "fr-lu": "Français - Luxembourg",
  "nl-be": "Nederlands - België",
  "fa-ir": "فارسی - ایران",
- "gu-in": "ગુજરાતી - ભારત"
+ "gu-in": "ગુજરાતી - ભારત",
+ "ha-ng": "Hausa - Najeriya"
 };
