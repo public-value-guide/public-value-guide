@@ -242,6 +242,8 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `pl-001` | Polski — Polish (World), currently an identical copy of `pl-pl`. |
 | `ro-ro` | Română (România) — Romanian (Romania), in standard Romanian with a formal register and English technical terms retained where no settled Romanian rendering exists. |
 | `ro-001` | Română — Romanian (World), currently an identical copy of `ro-ro`. |
+| `sk-sk` | Slovenčina (Slovensko) — Slovak (Slovakia), in standard Slovak with a formal register and English technical terms retained where no settled Slovak rendering exists. |
+| `sk-001` | Slovenčina — Slovak (World), currently an identical copy of `sk-sk`. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
@@ -284,6 +286,8 @@ Nigerian Pidgin translation caveat: topic content and directory slugs in `pcm-ng
 Polish translation caveat: topic content and directory slugs in `pl-pl` and `pl-001` are AI-drafted, in standard Polish with a formal register and the Polish public-administration vocabulary (for example "wartość publiczna", "współprodukcja", "dobra wartościowane"); English technical terms and section headings are retained where no settled Polish rendering exists. Public-facing or funded use should have them reviewed by a Polish-language editor familiar with public-administration terminology, particularly for case and gender agreement in long sentences and for terms (for example "strangler fig pattern" or "differential privacy") that have competing Polish renderings.
 
 Romanian translation caveat: topic content and directory slugs in `ro-ro` and `ro-001` are AI-drafted, in standard Romanian with a formal register and Romanian public-administration vocabulary (for example "valoare publică", "coproducție", "bunuri meritorii"); English technical terms, section headings and maturity-table headers are retained where no settled Romanian rendering exists. Public-facing or funded use should have them reviewed by a Romanian-language editor familiar with public-administration terminology, particularly for diacritics, imperative-plus-pronoun forms, and terms (for example "strangler fig pattern" or "differential privacy") that have competing Romanian renderings.
+
+Slovak translation caveat: topic content and directory slugs in `sk-sk` and `sk-001` are AI-drafted, in standard Slovak with a formal register and Slovak public-administration vocabulary (for example "verejná hodnota", "koprodukcia", "záslužné statky"); English technical terms, section headings and maturity-table headers are retained where no settled Slovak rendering exists. Public-facing or funded use should have them reviewed by a Slovak-language editor familiar with public-administration terminology, particularly for imperative forms and terms (for example "strangler fig pattern" or "differential privacy") that have competing Slovak renderings.
 
 French translation caveat: topic content and directory slugs in `fr-001` are AI-drafted, using neutral/international French vocabulary and grammar (formal "vous", avoiding France-, Belgium-, Switzerland-, Quebec-, or West-Africa-specific idiom) rather than any single national variant. Public-facing or funded use should have them reviewed by a professional French-language editor familiar with public-administration terminology across the Francophone world.
 

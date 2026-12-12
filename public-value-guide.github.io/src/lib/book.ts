@@ -165,7 +165,9 @@ export const LOCALES: Locale[] = [
   { slug: 'pl-pl', label: "Polski - Polska" },
   { slug: 'pl-001', label: "Polski" },
   { slug: 'ro-ro', label: "Română - România" },
-  { slug: 'ro-001', label: "Română" }
+  { slug: 'ro-001', label: "Română" },
+  { slug: 'sk-sk', label: "Slovenčina - Slovensko" },
+  { slug: 'sk-001', label: "Slovenčina" }
 ];
 
 /**
@@ -1036,6 +1038,14 @@ PART_TRANSLATIONS['ro-ro'] = {
   5: { title: 'Tehnologie digitală, software și inginerie', tagline: 'Valoarea publică a tehnologiei: guvernare digitală, inteligență artificială, software, date și securitate cibernetică' }
 };
 PART_TRANSLATIONS['ro-001'] = PART_TRANSLATIONS['ro-ro'];
+PART_TRANSLATIONS['sk-sk'] = {
+  1: { title: 'Základné myšlienky', tagline: 'Čím sa verejná hodnota líši od trhovej hodnoty alebo od samotného demokratického mandátu a ktoré modely ju vysvetľujú' },
+  2: { title: 'Meranie a dôkazy', tagline: 'Súprava nástrojov analytika: merať výsledky, podložiť rozhodnutia, testovať tvrdenia' },
+  3: { title: 'Systémy, riadenie a priority', tagline: 'Ako sú organizácie verejného a sociálneho sektora štruktúrované, financované a zodpovedné' },
+  4: { title: 'Globálne a spoločenské otázky', tagline: 'Verejná hodnota nad rámec jednej organizácie: správanie, dôvera, planéta a verejná diskusia' },
+  5: { title: 'Digitálne technológie, softvér a inžinierstvo', tagline: 'Verejná hodnota technológií: digitálna vláda, umelá inteligencia, softvér, údaje a kybernetická bezpečnosť' }
+};
+PART_TRANSLATIONS['sk-001'] = PART_TRANSLATIONS['sk-sk'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

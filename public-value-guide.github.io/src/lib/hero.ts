@@ -589,6 +589,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Un ghid practic despre cele mai bune practici pentru crearea de valoare publică în administrație și în sectorul social.",
   "intro": "Acest ghid este destinat celor care conduc organizații din sectorul public și social: șefi de organizații, funcționari locali, directori de organizații non-profit și liderii de politici, digitalizare, finanțe și operațiuni care lucrează cu ei. Pornește de la triunghiul strategic al lui Mark Moore și aplică teoria valorii publice la decizii practice în 33 de teme de sine stătătoare.",
   "translations": "Traduceri: "
+ },
+ "sk-sk": {
+  "tagline": "Praktická príručka o najlepších postupoch tvorby verejnej hodnoty vo verejnej správe a v sociálnom sektore.",
+  "intro": "Táto príručka je určená tým, ktorí vedú organizácie verejného a sociálneho sektora: riaditeľom organizácií, miestnym úradníkom, vedúcim neziskových organizácií a lídrom v oblasti politiky, digitalizácie, financií a prevádzky, ktorí s nimi spolupracujú. Vychádza zo strategického trojuholníka Marka Moorea a uplatňuje teóriu verejnej hodnoty na praktické rozhodnutia v 33 samostatných témach.",
+  "translations": "Preklady: "
+ },
+ "sk-001": {
+  "tagline": "Praktická príručka o najlepších postupoch tvorby verejnej hodnoty vo verejnej správe a v sociálnom sektore.",
+  "intro": "Táto príručka je určená tým, ktorí vedú organizácie verejného a sociálneho sektora: riaditeľom organizácií, miestnym úradníkom, vedúcim neziskových organizácií a lídrom v oblasti politiky, digitalizácie, financií a prevádzky, ktorí s nimi spolupracujú. Vychádza zo strategického trojuholníka Marka Moorea a uplatňuje teóriu verejnej hodnoty na praktické rozhodnutia v 33 samostatných témach.",
+  "translations": "Preklady: "
  }
 };
 
@@ -710,5 +720,7 @@ export const ENDONYMS: Record<string, string> = {
  "pl-pl": "Polski (Polska)",
  "pl-001": "Polski",
  "ro-ro": "Română (România)",
- "ro-001": "Română"
+ "ro-001": "Română",
+ "sk-sk": "Slovenčina (Slovensko)",
+ "sk-001": "Slovenčina"
 };

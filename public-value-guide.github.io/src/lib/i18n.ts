@@ -2977,6 +2977,61 @@ const roRo: UiStrings = {
   }
 };
 
+const skSk: UiStrings = {
+  siteTitle: 'Public Value Guide',
+  skipToContent: 'Prejsť na hlavný obsah',
+  nav: { contents: 'Obsah', glossary: 'Slovník', index: 'Register', source: 'Zdroj' },
+  breadcrumb: { home: 'Domov', contents: 'Obsah' },
+  picker: { theme: 'Téma', locale: 'Jazyk', textSize: 'Veľkosť textu', share: 'Zdieľať',
+    search: 'Hľadať',
+    searchInput: 'Hľadať v príručke',
+    searchSubmit: 'Spustiť vyhľadávanie'
+  },
+  share: {
+    emailLink: 'Poslať odkaz e-mailom',
+    shareOnLinkedIn: 'Zdieľať na LinkedIn',
+    shareOnReddit: 'Zdieľať na Reddit',
+    shareOnBluesky: 'Zdieľať na Bluesky',
+    shareOnMastodon: 'Zdieľať na Mastodon',
+    copyLink: 'Kopírovať odkaz',
+    copied: 'Skopírované!',
+    copyFailed: 'Kopírovanie zlyhalo — skopírujte adresu z adresného riadka'
+  },
+  contents: {
+    pageTitle: 'Obsah',
+    lead: 'Každá téma sa dá čítať samostatne. Čítajte od začiatku do konca ako kurz verejnej hodnoty, alebo prejdite priamo k téme, ktorá zodpovedá rozhodnutiu, ktorému čelíte.',
+    readingIn: (label) => `Čítate vydanie: ${label}. Jazyk zmeníte výberom v hornej časti stránky.`,
+    frontMatter: 'Úvodné časti',
+    part: (n) => `Časť ${n}`,
+    reference: 'Referenčný materiál'
+  },
+  topic: {
+    topicEyebrow: (n) => `Téma ${n}`,
+    paginationLabel: 'Témy',
+    onThisPage: 'Na tejto stránke',
+    previous: 'Predchádzajúca',
+    next: 'Nasledujúca'
+  },
+  links: { label: 'Odkazy', skills: 'Zručnosti AI', llms: 'Pre agentov AI (llms.txt)', issues: 'Nahlásiť problém' },
+  results: {
+    label: 'Výsledky vyhľadávania',
+    heading: (q) => `Hľadanie: ${q}`,
+    searching: 'Hľadá sa…',
+    none: (q) => `Žiadne výsledky pre „${q}“.`,
+    browse: 'Prezrieť obsah',
+    failed: 'Index vyhľadávania sa nepodarilo načítať.',
+    count: (n, more) => `Výsledky: ${n}${more ? '+' : ''}`,
+    button: 'Hľadať'
+  },
+  footer: {
+    tagline:
+      'Praktická príručka s globálnym rozhľadom o najlepších postupoch tvorby verejnej hodnoty vo verejnej správe a v sociálnom sektore.',
+    sourceAndContributions: 'Zdroj a príspevky:',
+    builtWith: 'Vytvorené pomocou',
+    ledBy: 'Vedie'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -3095,7 +3150,9 @@ const STRINGS: Record<string, UiStrings> = {
   'pl-pl': plPl,
   'pl-001': plPl,
   'ro-ro': roRo,
-  'ro-001': roRo
+  'ro-001': roRo,
+  'sk-sk': skSk,
+  'sk-001': skSk
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */
