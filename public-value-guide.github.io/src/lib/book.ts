@@ -173,7 +173,9 @@ export const LOCALES: Locale[] = [
   { slug: 'ta-in', label: "தமிழ் - இந்தியா" },
   { slug: 'ta-001', label: "தமிழ்" },
   { slug: 'te-in', label: "తెలుగు - భారతదేశం" },
-  { slug: 'te-001', label: "తెలుగు" }
+  { slug: 'te-001', label: "తెలుగు" },
+  { slug: 'tl-ph', label: "Tagalog - Pilipinas" },
+  { slug: 'tl-001', label: "Tagalog" }
 ];
 
 /**
@@ -1076,6 +1078,14 @@ PART_TRANSLATIONS['te-in'] = {
   5: { title: 'డిజిటల్ సాంకేతికత, సాఫ్ట్‌వేర్, ఇంజనీరింగ్', tagline: 'సాంకేతికత యొక్క ప్రజా విలువ: డిజిటల్ ప్రభుత్వం, కృత్రిమ మేధ, సాఫ్ట్‌వేర్, డేటా, సైబర్ భద్రత' }
 };
 PART_TRANSLATIONS['te-001'] = PART_TRANSLATIONS['te-in'];
+PART_TRANSLATIONS['tl-ph'] = {
+  1: { title: 'Mga Pundasyon', tagline: 'Kung paano naiiba ang pampublikong halaga sa halaga sa pamilihan at sa demokratikong mandato lamang, at ang mga modelong nagpapaliwanag nito' },
+  2: { title: 'Pagsukat, Ebalwasyon, at Ebidensya', tagline: 'Ang buong toolkit ng analyst: pagsukat ng kalalabasan, pagbibigay-katwiran sa mga pasya, at pagsubok ng mga pahayag' },
+  3: { title: 'Mga Sistema, Pamamahala, at Prayoridad', tagline: 'Kung paano binabalangkas, pinopondohan, at pinapanagot ang mga organisasyon ng pampubliko at sosyal na sektor' },
+  4: { title: 'Mga Isyung Pandaigdig at Panlipunan', tagline: 'Pampublikong halaga lampas sa iisang organisasyon: pag-uugali, tiwala, ang planeta, at ang pampublikong usapan' },
+  5: { title: 'Digital na Teknolohiya, Software, at Engineering', tagline: 'Ang pampublikong halaga ng teknolohiya: digital na pamahalaan, AI, software, datos, at cyber security' }
+};
+PART_TRANSLATIONS['tl-001'] = PART_TRANSLATIONS['tl-ph'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

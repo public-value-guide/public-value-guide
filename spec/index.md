@@ -250,6 +250,8 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `ta-001` | தமிழ் — Tamil (World), currently an identical copy of `ta-in`. |
 | `te-in` | తెలుగు (భారతదేశం) — Telugu (India), in standard written Telugu with a formal register and English technical terms retained where no settled Telugu rendering exists. |
 | `te-001` | తెలుగు — Telugu (World), currently an identical copy of `te-in`. |
+| `tl-ph` | Tagalog (Pilipinas) — Tagalog/Filipino (Philippines), in standard written Filipino with a formal register and English technical terms retained where no settled Tagalog rendering exists. |
+| `tl-001` | Tagalog — Tagalog (World), currently an identical copy of `tl-ph`. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
@@ -300,6 +302,8 @@ Slovenian translation caveat: the `sl-si` and `sl-001` locales are AI-drafted tr
 Tamil translation caveat: the `ta-in` and `ta-001` locales are AI-drafted translations into standard written Tamil with a formal register, keeping English technical terms and proper names where no settled Tamil rendering exists; they need review by a native-speaking subject-matter reader before being treated as authoritative.
 
 Telugu translation caveat: the `te-in` and `te-001` locales are AI-drafted translations into standard written Telugu with a formal register, keeping English technical terms and proper names where no settled Telugu rendering exists; they need review by a native-speaking subject-matter reader before being treated as authoritative.
+
+Tagalog translation caveat: the `tl-ph` and `tl-001` locales are AI-drafted translations into standard written Filipino (Tagalog) with a formal register, keeping English technical terms and proper names where no settled Tagalog rendering exists; they need review by a native-speaking subject-matter reader before being treated as authoritative.
 
 French translation caveat: topic content and directory slugs in `fr-001` are AI-drafted, using neutral/international French vocabulary and grammar (formal "vous", avoiding France-, Belgium-, Switzerland-, Quebec-, or West-Africa-specific idiom) rather than any single national variant. Public-facing or funded use should have them reviewed by a professional French-language editor familiar with public-administration terminology across the Francophone world.
 

@@ -3197,6 +3197,61 @@ const teIn: UiStrings = {
   }
 };
 
+const tlPh: UiStrings = {
+  siteTitle: 'Public Value Guide',
+  skipToContent: 'Lumaktaw sa pangunahing nilalaman',
+  nav: { contents: 'Mga Nilalaman', glossary: 'Talasalitaan', index: 'Indeks', source: 'Source' },
+  breadcrumb: { home: 'Home', contents: 'Mga Nilalaman' },
+  picker: { theme: 'Tema', locale: 'Wika', textSize: 'Laki ng teksto', share: 'Ibahagi',
+    search: 'Maghanap',
+    searchInput: 'Maghanap sa gabay',
+    searchSubmit: 'Simulan ang paghahanap'
+  },
+  share: {
+    emailLink: 'I-email ang link',
+    shareOnLinkedIn: 'Ibahagi sa LinkedIn',
+    shareOnReddit: 'Ibahagi sa Reddit',
+    shareOnBluesky: 'Ibahagi sa Bluesky',
+    shareOnMastodon: 'Ibahagi sa Mastodon',
+    copyLink: 'Kopyahin ang link',
+    copied: 'Nakopya na!',
+    copyFailed: 'Hindi makopya — kopyahin ang URL mula sa address bar'
+  },
+  contents: {
+    pageTitle: 'Mga Nilalaman',
+    lead: 'Maaaring basahin nang mag-isa ang bawat paksa. Basahin mula umpisa hanggang dulo bilang kurso sa pampublikong halaga, o dumiretso sa paksang tumutugma sa pasyang hinaharap ninyo.',
+    readingIn: (label) => `Binabasa ninyo ang bersyong ${label}. Palitan ang wika gamit ang pagpipilian sa itaas ng pahina.`,
+    frontMatter: 'Panimulang bahagi',
+    part: (n) => `Bahagi ${n}`,
+    reference: 'Sangguniang materyal'
+  },
+  topic: {
+    topicEyebrow: (n) => `Paksa ${n}`,
+    paginationLabel: 'Mga paksa',
+    onThisPage: 'Sa pahinang ito',
+    previous: 'Nakaraan',
+    next: 'Susunod'
+  },
+  links: { label: 'Mga link', skills: 'Mga kasanayan sa AI', llms: 'Para sa mga AI agent (llms.txt)', issues: 'Mag-ulat ng isyu' },
+  results: {
+    label: 'Mga resulta ng paghahanap',
+    heading: (q) => `Paghahanap: ${q}`,
+    searching: 'Naghahanap …',
+    none: (q) => `Walang resulta para sa "${q}".`,
+    browse: 'Tingnan ang mga nilalaman',
+    failed: 'Hindi mai-load ang indeks ng paghahanap.',
+    count: (n, more) => `Mga resulta: ${n}${more ? '+' : ''}`,
+    button: 'Maghanap'
+  },
+  footer: {
+    tagline:
+      'Praktikal at may pandaigdigang pananaw na gabay sa pinakamahuhusay na praktika sa paglikha ng pampublikong halaga sa pampublikong administrasyon at sosyal na sektor.',
+    sourceAndContributions: 'Source at mga ambag:',
+    builtWith: 'Binuo gamit ang:',
+    ledBy: 'Pinamumunuan ni'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -3323,7 +3378,9 @@ const STRINGS: Record<string, UiStrings> = {
   'ta-in': taIn,
   'ta-001': taIn,
   'te-in': teIn,
-  'te-001': teIn
+  'te-001': teIn,
+  'tl-ph': tlPh,
+  'tl-001': tlPh
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */

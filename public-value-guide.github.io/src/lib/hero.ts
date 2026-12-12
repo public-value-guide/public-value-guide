@@ -629,6 +629,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "ప్రజా పరిపాలనలో, సామాజిక రంగంలో ప్రజా విలువను సృష్టించడానికి ఉత్తమ ఆచరణలపై ఆచరణాత్మక గైడ్.",
   "intro": "ఈ గైడ్ ప్రజా, సామాజిక రంగ సంస్థల నాయకుల కోసం: ఏజెన్సీ అధిపతులు, స్థానిక అధికారులు, లాభాపేక్షలేని సంస్థల నిర్వాహకులు, వారితో పని చేసే విధాన, డిజిటల్, ఆర్థిక, కార్యకలాపాల నాయకులు. ఇది మార్క్ మూర్ వ్యూహాత్మక త్రికోణంపై నిర్మించబడి, 33 స్వతంత్ర అంశాలలో ప్రజా విలువ సిద్ధాంతాన్ని ఆచరణాత్మక నిర్ణయాలకు వర్తింపజేస్తుంది.",
   "translations": "అనువాదాలు: "
+ },
+ "tl-ph": {
+  "tagline": "Praktikal na gabay sa pinakamahuhusay na praktika sa paglikha ng pampublikong halaga sa pampublikong administrasyon at sosyal na sektor.",
+  "intro": "Para sa mga lider ng organisasyon ng pampubliko at sosyal na sektor ang gabay na ito: mga pinuno ng ahensya, lokal na opisyal, tagapamahala ng nonprofit, at mga lider sa patakaran, digital, pananalapi, at operasyon na nagtatrabaho kasama nila. Nakabatay ito sa estratehikong tatsulok ni Mark Moore at inilalapat ang teorya ng pampublikong halaga sa mga praktikal na pasya sa 33 paksang nakatatayo nang mag-isa.",
+  "translations": "Mga salin: "
+ },
+ "tl-001": {
+  "tagline": "Praktikal na gabay sa pinakamahuhusay na praktika sa paglikha ng pampublikong halaga sa pampublikong administrasyon at sosyal na sektor.",
+  "intro": "Para sa mga lider ng organisasyon ng pampubliko at sosyal na sektor ang gabay na ito: mga pinuno ng ahensya, lokal na opisyal, tagapamahala ng nonprofit, at mga lider sa patakaran, digital, pananalapi, at operasyon na nagtatrabaho kasama nila. Nakabatay ito sa estratehikong tatsulok ni Mark Moore at inilalapat ang teorya ng pampublikong halaga sa mga praktikal na pasya sa 33 paksang nakatatayo nang mag-isa.",
+  "translations": "Mga salin: "
  }
 };
 
@@ -758,5 +768,7 @@ export const ENDONYMS: Record<string, string> = {
  "ta-in": "தமிழ் (இந்தியா)",
  "ta-001": "தமிழ்",
  "te-in": "తెలుగు (భారతదేశం)",
- "te-001": "తెలుగు"
+ "te-001": "తెలుగు",
+ "tl-ph": "Tagalog (Pilipinas)",
+ "tl-001": "Tagalog"
 };
