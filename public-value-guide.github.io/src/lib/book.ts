@@ -171,7 +171,9 @@ export const LOCALES: Locale[] = [
   { slug: 'sl-si', label: "Slovenščina - Slovenija" },
   { slug: 'sl-001', label: "Slovenščina" },
   { slug: 'ta-in', label: "தமிழ் - இந்தியா" },
-  { slug: 'ta-001', label: "தமிழ்" }
+  { slug: 'ta-001', label: "தமிழ்" },
+  { slug: 'te-in', label: "తెలుగు - భారతదేశం" },
+  { slug: 'te-001', label: "తెలుగు" }
 ];
 
 /**
@@ -1066,6 +1068,14 @@ PART_TRANSLATIONS['ta-in'] = {
   5: { title: 'எண்மத் தொழில்நுட்பம், மென்பொருள், பொறியியல்', tagline: 'தொழில்நுட்பத்தின் பொது மதிப்பு: எண்ம அரசாங்கம், செயற்கை நுண்ணறிவு, மென்பொருள், தரவு, இணையப் பாதுகாப்பு' }
 };
 PART_TRANSLATIONS['ta-001'] = PART_TRANSLATIONS['ta-in'];
+PART_TRANSLATIONS['te-in'] = {
+  1: { title: 'పునాది భావనలు', tagline: 'ప్రజా విలువ మార్కెట్ విలువ నుండి, కేవలం ప్రజాస్వామ్య ఆదేశం నుండి ఎలా భిన్నం, దానిని వివరించే నమూనాలు ఏవి' },
+  2: { title: 'కొలత, సాక్ష్యం', tagline: 'విశ్లేషకుని పూర్తి సాధనపెట్టె: ఫలితాలను కొలవడం, నిర్ణయాలను సమర్థించడం, వాదనలను పరీక్షించడం' },
+  3: { title: 'సంస్థలు, పాలన, ప్రాధాన్యతలు', tagline: 'ప్రజా, సామాజిక రంగ సంస్థలు ఎలా నిర్మించబడతాయి, నిధులు పొందుతాయి, జవాబుదారీగా ఉంచబడతాయి' },
+  4: { title: 'ప్రపంచ, సామాజిక అంశాలు', tagline: 'ఒక సంస్థకు మించిన ప్రజా విలువ: ప్రవర్తన, నమ్మకం, భూగ్రహం, ప్రజా చర్చ' },
+  5: { title: 'డిజిటల్ సాంకేతికత, సాఫ్ట్‌వేర్, ఇంజనీరింగ్', tagline: 'సాంకేతికత యొక్క ప్రజా విలువ: డిజిటల్ ప్రభుత్వం, కృత్రిమ మేధ, సాఫ్ట్‌వేర్, డేటా, సైబర్ భద్రత' }
+};
+PART_TRANSLATIONS['te-001'] = PART_TRANSLATIONS['te-in'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

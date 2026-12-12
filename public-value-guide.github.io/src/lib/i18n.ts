@@ -3142,6 +3142,61 @@ const taIn: UiStrings = {
   }
 };
 
+const teIn: UiStrings = {
+  siteTitle: 'Public Value Guide',
+  skipToContent: 'ప్రధాన కంటెంట్‌కు వెళ్లు',
+  nav: { contents: 'విషయ సూచిక', glossary: 'పదకోశం', index: 'అనుక్రమణిక', source: 'మూలం' },
+  breadcrumb: { home: 'హోమ్', contents: 'విషయ సూచిక' },
+  picker: { theme: 'రూపం', locale: 'భాష', textSize: 'అక్షరాల పరిమాణం', share: 'షేర్ చేయి',
+    search: 'వెతుకు',
+    searchInput: 'గైడ్‌లో వెతకండి',
+    searchSubmit: 'వెతుకులాట ప్రారంభించు'
+  },
+  share: {
+    emailLink: 'లింక్‌ను ఇమెయిల్ చేయి',
+    shareOnLinkedIn: 'LinkedInలో షేర్ చేయి',
+    shareOnReddit: 'Redditలో షేర్ చేయి',
+    shareOnBluesky: 'Blueskyలో షేర్ చేయి',
+    shareOnMastodon: 'Mastodonలో షేర్ చేయి',
+    copyLink: 'లింక్‌ను కాపీ చేయి',
+    copied: 'కాపీ అయింది!',
+    copyFailed: 'కాపీ చేయలేకపోయాం — చిరునామా బార్ నుండి URLను కాపీ చేయండి'
+  },
+  contents: {
+    pageTitle: 'విషయ సూచిక',
+    lead: 'ప్రతి అంశాన్ని విడిగా చదవవచ్చు. ప్రజా విలువ కోర్సుగా మొదటి నుండి చివరి వరకు చదవవచ్చు, లేదా మీ ముందున్న నిర్ణయానికి సరిపోయే అంశానికి నేరుగా వెళ్లవచ్చు.',
+    readingIn: (label) => `మీరు చదువుతున్న వెర్షన్: ${label}. పేజీ పైన ఉన్న ఎంపికతో భాషను మార్చవచ్చు.`,
+    frontMatter: 'ముందు భాగం',
+    part: (n) => `భాగం ${n}`,
+    reference: 'సూచన సామగ్రి'
+  },
+  topic: {
+    topicEyebrow: (n) => `అంశం ${n}`,
+    paginationLabel: 'అంశాలు',
+    onThisPage: 'ఈ పేజీలో',
+    previous: 'మునుపటిది',
+    next: 'తదుపరిది'
+  },
+  links: { label: 'లింక్‌లు', skills: 'AI నైపుణ్యాలు', llms: 'AI ఏజెంట్ల కోసం (llms.txt)', issues: 'సమస్యను నివేదించండి' },
+  results: {
+    label: 'వెతుకులాట ఫలితాలు',
+    heading: (q) => `వెతుకులాట: ${q}`,
+    searching: 'వెతుకుతోంది …',
+    none: (q) => `"${q}" కోసం ఫలితాలు లేవు.`,
+    browse: 'విషయ సూచికను చూడండి',
+    failed: 'వెతుకులాట సూచికను లోడ్ చేయలేకపోయాం.',
+    count: (n, more) => `ఫలితాలు: ${n}${more ? '+' : ''}`,
+    button: 'వెతుకు'
+  },
+  footer: {
+    tagline:
+      'ప్రజా పరిపాలనలో, సామాజిక రంగంలో ప్రజా విలువను సృష్టించడానికి ఉత్తమ ఆచరణల గురించి, ప్రపంచ దృక్పథంతో కూడిన ఆచరణాత్మక గైడ్.',
+    sourceAndContributions: 'మూలం, సహకారాలు:',
+    builtWith: 'దీనితో నిర్మించబడింది:',
+    ledBy: 'నేతృత్వం'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -3266,7 +3321,9 @@ const STRINGS: Record<string, UiStrings> = {
   'sl-si': slSi,
   'sl-001': slSi,
   'ta-in': taIn,
-  'ta-001': taIn
+  'ta-001': taIn,
+  'te-in': teIn,
+  'te-001': teIn
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */
