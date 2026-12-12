@@ -2812,6 +2812,61 @@ const pa001: UiStrings = {
   }
 };
 
+const pcmNg: UiStrings = {
+  siteTitle: 'Public Value Guide',
+  skipToContent: 'Skip go di main content',
+  nav: { contents: 'Wetin dey inside', glossary: 'Glossary', index: 'Index', source: 'Source' },
+  breadcrumb: { home: 'Home', contents: 'Wetin dey inside' },
+  picker: { theme: 'Theme', locale: 'Language', textSize: 'Text size', share: 'Share',
+    search: 'Search',
+    searchInput: 'Search di guide',
+    searchSubmit: 'Start search'
+  },
+  share: {
+    emailLink: 'Send link by email',
+    shareOnLinkedIn: 'Share for LinkedIn',
+    shareOnReddit: 'Share for Reddit',
+    shareOnBluesky: 'Share for Bluesky',
+    shareOnMastodon: 'Share for Mastodon',
+    copyLink: 'Copy link',
+    copied: 'Don copy am!',
+    copyFailed: 'We no fit copy am — copy di address from di address bar'
+  },
+  contents: {
+    pageTitle: 'Wetin dey inside',
+    lead: 'Each topik fit stand alone. Read from start to finish like course for public value, or jump straight go di topik wey match di decision wey dey your front.',
+    readingIn: (label) => `You dey read di ${label} edition. Use di picker for di top of di page to change language.`,
+    frontMatter: 'Front matter',
+    part: (n) => `Part ${n}`,
+    reference: 'Reference'
+  },
+  topic: {
+    topicEyebrow: (n) => `Topik ${n}`,
+    paginationLabel: 'Topiks',
+    onThisPage: 'For dis page',
+    previous: 'Before',
+    next: 'Next'
+  },
+  links: { label: 'Links', skills: 'AI skills', llms: 'For AI agents (llms.txt)', issues: 'Report problem' },
+  results: {
+    label: 'Search results',
+    heading: (q) => `Search: ${q}`,
+    searching: 'We dey search…',
+    none: (q) => `We no find anything for “${q}”.`,
+    browse: 'Look di contents',
+    failed: 'We no fit load di search index.',
+    count: (n, more) => `Results: ${n}${more ? '+' : ''}`,
+    button: 'Search'
+  },
+  footer: {
+    tagline:
+      'Practical guide, with global view, for best practices to create public value inside government and di social sector.',
+    sourceAndContributions: 'Source and contributions:',
+    builtWith: 'Dem build am with',
+    ledBy: 'Led by'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -2924,7 +2979,9 @@ const STRINGS: Record<string, UiStrings> = {
   'mr-001': mrIn,
   'mt-mt': mtMt,
   'mt-001': mtMt,
-  'pa-001': pa001
+  'pa-001': pa001,
+  'pcm-ng': pcmNg,
+  'pcm-001': pcmNg
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */

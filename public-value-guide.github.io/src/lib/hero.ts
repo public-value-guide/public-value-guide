@@ -559,6 +559,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "ਸਰਕਾਰ ਅਤੇ ਸਮਾਜਿਕ ਖੇਤਰ ਵਿੱਚ ਜਨਤਕ ਮੁੱਲ ਸਿਰਜਣ ਦੇ ਉੱਤਮ ਅਭਿਆਸਾਂ ਲਈ ਵਿਵਹਾਰਕ ਗਾਈਡ।",
   "intro": "ਇਹ ਗਾਈਡ ਜਨਤਕ ਅਤੇ ਸਮਾਜਿਕ ਖੇਤਰ ਦੇ ਸੰਗਠਨਾਂ ਨੂੰ ਚਲਾਉਣ ਵਾਲਿਆਂ ਲਈ ਹੈ: ਸੰਗਠਨ ਮੁਖੀ, ਸਥਾਨਕ ਸਰਕਾਰ ਦੇ ਅਧਿਕਾਰੀ, ਗੈਰ-ਮੁਨਾਫ਼ਾ ਨਿਰਦੇਸ਼ਕ, ਅਤੇ ਉਨ੍ਹਾਂ ਨਾਲ ਕੰਮ ਕਰਨ ਵਾਲੇ ਨੀਤੀ, ਡਿਜੀਟਲ, ਵਿੱਤ ਅਤੇ ਸੰਚਾਲਨ ਦੇ ਆਗੂ। ਇਹ Mark Moore ਦੇ ਰਣਨੀਤਕ ਤਿਕੋਣ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਜਨਤਕ ਮੁੱਲ ਸਿਧਾਂਤ ਨੂੰ 33 ਸੁਤੰਤਰ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਵਿਵਹਾਰਕ ਫ਼ੈਸਲਿਆਂ ਤੇ ਲਾਗੂ ਕਰਦੀ ਹੈ।",
   "translations": "ਅਨੁਵਾਦ: "
+ },
+ "pcm-ng": {
+  "tagline": "Practical guide to best practices for how to create public value inside government and di social sector.",
+  "intro": "Dis guide na for people wey dey lead public and social sector organizations: heads of organizations, local government officials, nonprofit directors, and di policy, digital, finance, and operations leaders wey dey work with dem. E start from Mark Moore strategic triangle and e apply public value theory to practical decisions across 33 topiks wey fit stand alone.",
+  "translations": "Translations: "
+ },
+ "pcm-001": {
+  "tagline": "Practical guide to best practices for how to create public value inside government and di social sector.",
+  "intro": "Dis guide na for people wey dey lead public and social sector organizations: heads of organizations, local government officials, nonprofit directors, and di policy, digital, finance, and operations leaders wey dey work with dem. E start from Mark Moore strategic triangle and e apply public value theory to practical decisions across 33 topiks wey fit stand alone.",
+  "translations": "Translations: "
  }
 };
 
@@ -674,5 +684,7 @@ export const ENDONYMS: Record<string, string> = {
  "mr-001": "मराठी",
  "mt-mt": "Malti (Malta)",
  "mt-001": "Malti",
- "pa-001": "ਪੰਜਾਬੀ"
+ "pa-001": "ਪੰਜਾਬੀ",
+ "pcm-ng": "Naijá (Nigeria)",
+ "pcm-001": "Naijá"
 };

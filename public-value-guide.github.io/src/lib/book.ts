@@ -159,7 +159,9 @@ export const LOCALES: Locale[] = [
   { slug: 'mr-001', label: "मराठी" },
   { slug: 'mt-mt', label: "Malti - Malta" },
   { slug: 'mt-001', label: "Malti" },
-  { slug: 'pa-001', label: "ਪੰਜਾਬੀ" }
+  { slug: 'pa-001', label: "ਪੰਜਾਬੀ" },
+  { slug: 'pcm-ng', label: "Naijá - Nigeria" },
+  { slug: 'pcm-001', label: "Naijá" }
 ];
 
 /**
@@ -1006,6 +1008,14 @@ PART_TRANSLATIONS['pa-001'] = {
   4: { title: 'ਵਿਸ਼ਵ-ਵਿਆਪੀ ਅਤੇ ਸਮਾਜਿਕ ਮੁੱਦੇ', tagline: 'ਇੱਕ ਸੰਗਠਨ ਤੋਂ ਪਰ੍ਹੇ ਜਨਤਕ ਮੁੱਲ: ਵਿਵਹਾਰ, ਭਰੋਸਾ, ਧਰਤੀ ਅਤੇ ਜਨਤਕ ਵਿਚਾਰ-ਵਟਾਂਦਰਾ' },
   5: { title: 'ਡਿਜੀਟਲ, ਸਾਫਟਵੇਅਰ ਅਤੇ ਤਕਨਾਲੋਜੀ', tagline: 'ਤਕਨਾਲੋਜੀ ਦਾ ਜਨਤਕ ਮੁੱਲ: ਡਿਜੀਟਲ ਸਰਕਾਰ, ਏ.ਆਈ., ਸਾਫਟਵੇਅਰ, ਡਾਟਾ ਅਤੇ ਸਾਈਬਰ ਸੁਰੱਖਿਆ' }
 };
+PART_TRANSLATIONS['pcm-ng'] = {
+  1: { title: 'Di Foundation Ideas', tagline: 'Wetin make public value different from market value or from just democratic mandate, and di models wey dey explain am' },
+  2: { title: 'Measurement and Evidence', tagline: 'Di analyst toolkit: measure outcomes, justify decisions, test claims' },
+  3: { title: 'Systems, Governance, and Priorities', tagline: 'How dem dey arrange, fund, and hold public and social sector organizations accountable' },
+  4: { title: 'Global and Social Matters', tagline: 'Public value beyond one organization: behavior, trust, di planet, and public conversation' },
+  5: { title: 'Digital, Software, and Technology', tagline: 'Public value of technology: digital government, AI, software, data, and cybersecurity' }
+};
+PART_TRANSLATIONS['pcm-001'] = PART_TRANSLATIONS['pcm-ng'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

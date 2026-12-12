@@ -236,6 +236,8 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `mt-mt` | Malti (Malta) — Maltese (Malta), following Maltese public-administration terminology conventions. |
 | `mt-001` | Malti — Maltese (World), currently an identical copy of `mt-mt`. |
 | `pa-001` | ਪੰਜਾਬੀ (ਵਿਸ਼ਵ) — Punjabi (World), standard Punjabi in Gurmukhi script in a formal register with neutral public-administration terminology; directory slugs are in Gurmukhi script; headings and cross-reference numbers use ASCII digits. |
+| `pcm-ng` | Naijá (Nigeria) — Nigerian Pidgin (Nigeria), in English-lexifier Naijá usage with English technical terms retained. |
+| `pcm-001` | Naijá — Nigerian Pidgin (World), currently an identical copy of `pcm-ng`. |
 
 The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
@@ -272,6 +274,8 @@ Marathi translation caveat: topic content and directory slugs in `mr-in` and `mr
 Maltese translation caveat: topic content and directory slugs in `mt-mt` and `mt-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Maltese-language editor familiar with public-administration terminology, particularly for orthography (the letters ċ, ġ, ħ and ż, the article and its assimilation, and the use of English loanwords) and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Maltese renderings.
 
 Punjabi translation caveat: topic content and directory slugs in `pa-001` are AI-drafted. Public-facing or funded use should have them reviewed by a Punjabi-language editor familiar with public-administration terminology, particularly for Gurmukhi orthography and for technical terms (for example "public value", "co-production", and "merit goods") that have competing Punjabi renderings.
+
+Nigerian Pidgin translation caveat: topic content and directory slugs in `pcm-ng` and `pcm-001` are AI-drafted, in an English-lexifier Naijá register that keeps English technical terms and section headings. Pidgin has no single standard orthography, so spelling and word choice vary by writer and region. Public-facing or funded use should have them reviewed by a Nigerian Pidgin speaker familiar with public-administration terminology, particularly for register (formal versus conversational), orthography, and which English terms to keep or render.
 
 French translation caveat: topic content and directory slugs in `fr-001` are AI-drafted, using neutral/international French vocabulary and grammar (formal "vous", avoiding France-, Belgium-, Switzerland-, Quebec-, or West-Africa-specific idiom) rather than any single national variant. Public-facing or funded use should have them reviewed by a professional French-language editor familiar with public-administration terminology across the Francophone world.
 
