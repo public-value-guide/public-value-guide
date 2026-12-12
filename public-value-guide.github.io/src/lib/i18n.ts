@@ -2868,7 +2868,7 @@ const pcmNg: UiStrings = {
 };
 
 const plPl: UiStrings = {
-  siteTitle: 'Public Value Guide',
+  siteTitle: 'Przewodnik po wartości publicznej',
   skipToContent: 'Przejdź do treści głównej',
   nav: { contents: 'Spis treści', glossary: 'Słownik', index: 'Indeks', source: 'Źródło' },
   breadcrumb: { home: 'Strona główna', contents: 'Spis treści' },
@@ -2923,7 +2923,7 @@ const plPl: UiStrings = {
 };
 
 const roRo: UiStrings = {
-  siteTitle: 'Public Value Guide',
+  siteTitle: 'Ghidul valorii publice',
   skipToContent: 'Sari la conținutul principal',
   nav: { contents: 'Cuprins', glossary: 'Glosar', index: 'Index', source: 'Sursă' },
   breadcrumb: { home: 'Acasă', contents: 'Cuprins' },
@@ -2978,7 +2978,7 @@ const roRo: UiStrings = {
 };
 
 const skSk: UiStrings = {
-  siteTitle: 'Public Value Guide',
+  siteTitle: 'Sprievodca verejnou hodnotou',
   skipToContent: 'Prejsť na hlavný obsah',
   nav: { contents: 'Obsah', glossary: 'Slovník', index: 'Register', source: 'Zdroj' },
   breadcrumb: { home: 'Domov', contents: 'Obsah' },
@@ -3033,7 +3033,7 @@ const skSk: UiStrings = {
 };
 
 const slSi: UiStrings = {
-  siteTitle: 'Public Value Guide',
+  siteTitle: 'Vodnik po javni vrednosti',
   skipToContent: 'Preskoči na glavno vsebino',
   nav: { contents: 'Vsebina', glossary: 'Slovar', index: 'Kazalo', source: 'Vir' },
   breadcrumb: { home: 'Domov', contents: 'Vsebina' },
@@ -3088,7 +3088,7 @@ const slSi: UiStrings = {
 };
 
 const taIn: UiStrings = {
-  siteTitle: 'Public Value Guide',
+  siteTitle: 'பொது மதிப்பு வழிகாட்டி',
   skipToContent: 'முதன்மை உள்ளடக்கத்துக்குச் செல்',
   nav: { contents: 'உள்ளடக்கம்', glossary: 'சொற்களஞ்சியம்', index: 'அகரவரிசை', source: 'மூலம்' },
   breadcrumb: { home: 'முகப்பு', contents: 'உள்ளடக்கம்' },
@@ -3143,7 +3143,7 @@ const taIn: UiStrings = {
 };
 
 const teIn: UiStrings = {
-  siteTitle: 'Public Value Guide',
+  siteTitle: 'ప్రజా విలువ మార్గదర్శిని',
   skipToContent: 'ప్రధాన కంటెంట్‌కు వెళ్లు',
   nav: { contents: 'విషయ సూచిక', glossary: 'పదకోశం', index: 'అనుక్రమణిక', source: 'మూలం' },
   breadcrumb: { home: 'హోమ్', contents: 'విషయ సూచిక' },
@@ -3198,7 +3198,7 @@ const teIn: UiStrings = {
 };
 
 const tlPh: UiStrings = {
-  siteTitle: 'Public Value Guide',
+  siteTitle: 'Gabay sa Halagang Pampubliko',
   skipToContent: 'Lumaktaw sa pangunahing nilalaman',
   nav: { contents: 'Mga Nilalaman', glossary: 'Talasalitaan', index: 'Indeks', source: 'Source' },
   breadcrumb: { home: 'Home', contents: 'Mga Nilalaman' },
