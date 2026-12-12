@@ -253,7 +253,7 @@ The book is authored once, in the canonical locale, and translated into the othe
 | `tl-ph` | Tagalog (Pilipinas) — Tagalog/Filipino (Philippines), in standard written Filipino with a formal register and English technical terms retained where no settled Tagalog rendering exists. |
 | `tl-001` | Tagalog — Tagalog (World), currently an identical copy of `tl-ph`. |
 
-The table above lists the locales with notes on terminology and script. The book is published in 60 locales in all; the directory names under `locales/` are the authoritative list, and each follows the naming convention above.
+The table above lists the locales with notes on terminology and script. The directory names under `locales/` are the authoritative list, and each follows the naming convention above.
 
 Every topic directory, in every locale, contains a file named `.locale-peer-id` holding a 32-character lowercase hexadecimal string followed by a newline. The same string appears in every locale's translation of the same logical topic, generated once with `bin/locale-peer-id` and never regenerated. `locales/<locale>/<topics-dir>/.locale-peer-id` similarly carries one shared id for the "topics" collection itself, identical across every locale (60 today; see `locales/`). Use `bin/grep-locale-peer-id <id>` to find every locale's copy of a given topic.
 
@@ -364,7 +364,7 @@ A change that adds, renames, renumbers, or removes a topic or a defined term upd
 3. Draft to the template in the canonical locale (`en-gb-oxendict`) first.
 4. Reach the target length by depth (more concepts, sharper examples), never by padding.
 5. Self-check against §8, then register new terms in `GLOSSARY.md` and `INDEX.md` and tick the item in `tasks.md`.
-6. Only after the canonical topic is done, localize into the other 59 locales (every directory under `locales/`: adapt for the English variants `en-gb`, `en-us`, `en-001`; translate for all the others), preserving the `.locale-peer-id`.
+6. Only after the canonical topic is done, localize into every other locale (every directory under `locales/`: adapt for the English variants `en-gb`, `en-us`, `en-001`; translate for all the others), preserving the `.locale-peer-id`.
 
 One writer per file. Fan agents out across distinct topics only; never let two agents edit the same file concurrently. Before writing a new topic, confirm you have the final manifest — renumbering mid-flight is expensive (§11).
 

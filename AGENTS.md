@@ -1,6 +1,6 @@
 # AGENTS.md — Operating instructions for AI agents
 
-This repository is a book: the *Public Value Guide*, 33 Markdown topics in 5 parts plus a preface, published in 60 locales (one canonical, 59 localized). Agents do most of the authoring and checking. This file tells any agent how to work here safely.
+This repository is a book: the *Public Value Guide*, 33 Markdown topics in 5 parts plus a preface, published in one canonical locale plus many localized ones (the directories under `locales/` are the authoritative list). Agents do most of the authoring and checking. This file tells any agent how to work here safely.
 
 ## Specification Driven Development
 
@@ -52,7 +52,7 @@ An orchestrating agent assigns roles; a single agent may wear several hats for a
 3. Draft to the template in the canonical locale, `en-gb-oxendict`. Self-check against the definition of done (spec §8).
 4. Register new terms in `GLOSSARY.md` and `INDEX.md`; tick your item in `tasks.md`.
 5. Hand off to a reviewer running the spec §10 gates.
-6. Only after the canonical topic passes review, localize into the other 59 locales (every directory under `locales/`) — the directory and `.locale-peer-id` already exist; write `index.md` in each.
+6. Only after the canonical topic passes review, localize into every other locale (every directory under `locales/`) — the directory and `.locale-peer-id` already exist; write `index.md` in each.
 
 ## Workflow for localizing a topic
 

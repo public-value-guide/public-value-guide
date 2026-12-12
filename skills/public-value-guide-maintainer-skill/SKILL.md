@@ -60,6 +60,6 @@ leaves a diff; `publish-site.yml` deploys the site. Run `bin/check` and
 
 ## Pitfalls
 
-- AGENTS.md still says "60 locales" while `locales/` has 94 directories; trust the filesystem and the s4a table, and fix the doc when touching it.
+- Do not write a locale count into docs or prose; it goes stale. `locales/` and the s4a table are the authoritative list.
 - After parallel work, verify what reached disk before re-running.
 - The checkout may be on a non-main branch from another session; check `git branch` before committing.
