@@ -2922,6 +2922,61 @@ const plPl: UiStrings = {
   }
 };
 
+const roRo: UiStrings = {
+  siteTitle: 'Public Value Guide',
+  skipToContent: 'Sari la conținutul principal',
+  nav: { contents: 'Cuprins', glossary: 'Glosar', index: 'Index', source: 'Sursă' },
+  breadcrumb: { home: 'Acasă', contents: 'Cuprins' },
+  picker: { theme: 'Temă', locale: 'Limbă', textSize: 'Dimensiunea textului', share: 'Distribuie',
+    search: 'Caută',
+    searchInput: 'Caută în ghid',
+    searchSubmit: 'Pornește căutarea'
+  },
+  share: {
+    emailLink: 'Trimite linkul prin e-mail',
+    shareOnLinkedIn: 'Distribuie pe LinkedIn',
+    shareOnReddit: 'Distribuie pe Reddit',
+    shareOnBluesky: 'Distribuie pe Bluesky',
+    shareOnMastodon: 'Distribuie pe Mastodon',
+    copyLink: 'Copiază linkul',
+    copied: 'Copiat!',
+    copyFailed: 'Copierea a eșuat — copiază adresa din bara de adrese'
+  },
+  contents: {
+    pageTitle: 'Cuprins',
+    lead: 'Fiecare temă poate fi citită de sine stătătoare. Citește de la început până la sfârșit ca pe un curs de valoare publică sau mergi direct la tema care corespunde deciziei cu care te confrunți.',
+    readingIn: (label) => `Citești ediția: ${label}. Folosește selectorul din partea de sus a paginii pentru a schimba limba.`,
+    frontMatter: 'Părți introductive',
+    part: (n) => `Partea ${n}`,
+    reference: 'Material de referință'
+  },
+  topic: {
+    topicEyebrow: (n) => `Tema ${n}`,
+    paginationLabel: 'Teme',
+    onThisPage: 'Pe această pagină',
+    previous: 'Anterioara',
+    next: 'Următoarea'
+  },
+  links: { label: 'Legături', skills: 'Abilități IA', llms: 'Pentru agenți IA (llms.txt)', issues: 'Raportează o problemă' },
+  results: {
+    label: 'Rezultatele căutării',
+    heading: (q) => `Căutare: ${q}`,
+    searching: 'Se caută…',
+    none: (q) => `Niciun rezultat pentru „${q}”.`,
+    browse: 'Răsfoiește cuprinsul',
+    failed: 'Indexul de căutare nu a putut fi încărcat.',
+    count: (n, more) => `Rezultate: ${n}${more ? '+' : ''}`,
+    button: 'Caută'
+  },
+  footer: {
+    tagline:
+      'Un ghid practic, cu perspectivă globală, despre cele mai bune practici pentru crearea de valoare publică în administrație și în sectorul social.',
+    sourceAndContributions: 'Sursă și contribuții:',
+    builtWith: 'Construit cu',
+    ledBy: 'Coordonat de'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -3038,7 +3093,9 @@ const STRINGS: Record<string, UiStrings> = {
   'pcm-ng': pcmNg,
   'pcm-001': pcmNg,
   'pl-pl': plPl,
-  'pl-001': plPl
+  'pl-001': plPl,
+  'ro-ro': roRo,
+  'ro-001': roRo
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */

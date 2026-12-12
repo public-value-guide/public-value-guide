@@ -579,6 +579,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Praktyczny przewodnik po najlepszych praktykach tworzenia wartości publicznej w rządzie i sektorze społecznym.",
   "intro": "Ten przewodnik jest przeznaczony dla osób kierujących organizacjami sektora publicznego i społecznego: szefów organizacji, urzędników samorządowych, dyrektorów organizacji non-profit oraz liderów polityki, cyfryzacji, finansów i operacji, którzy z nimi pracują. Wychodzi od trójkąta strategicznego Marka Moore'a i stosuje teorię wartości publicznej do praktycznych decyzji w 33 samodzielnych tematach.",
   "translations": "Tłumaczenia: "
+ },
+ "ro-ro": {
+  "tagline": "Un ghid practic despre cele mai bune practici pentru crearea de valoare publică în administrație și în sectorul social.",
+  "intro": "Acest ghid este destinat celor care conduc organizații din sectorul public și social: șefi de organizații, funcționari locali, directori de organizații non-profit și liderii de politici, digitalizare, finanțe și operațiuni care lucrează cu ei. Pornește de la triunghiul strategic al lui Mark Moore și aplică teoria valorii publice la decizii practice în 33 de teme de sine stătătoare.",
+  "translations": "Traduceri: "
+ },
+ "ro-001": {
+  "tagline": "Un ghid practic despre cele mai bune practici pentru crearea de valoare publică în administrație și în sectorul social.",
+  "intro": "Acest ghid este destinat celor care conduc organizații din sectorul public și social: șefi de organizații, funcționari locali, directori de organizații non-profit și liderii de politici, digitalizare, finanțe și operațiuni care lucrează cu ei. Pornește de la triunghiul strategic al lui Mark Moore și aplică teoria valorii publice la decizii practice în 33 de teme de sine stătătoare.",
+  "translations": "Traduceri: "
  }
 };
 
@@ -698,5 +708,7 @@ export const ENDONYMS: Record<string, string> = {
  "pcm-ng": "Naijá (Nigeria)",
  "pcm-001": "Naijá",
  "pl-pl": "Polski (Polska)",
- "pl-001": "Polski"
+ "pl-001": "Polski",
+ "ro-ro": "Română (România)",
+ "ro-001": "Română"
 };

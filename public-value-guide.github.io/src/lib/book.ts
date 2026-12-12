@@ -163,7 +163,9 @@ export const LOCALES: Locale[] = [
   { slug: 'pcm-ng', label: "Naijá - Nigeria" },
   { slug: 'pcm-001', label: "Naijá" },
   { slug: 'pl-pl', label: "Polski - Polska" },
-  { slug: 'pl-001', label: "Polski" }
+  { slug: 'pl-001', label: "Polski" },
+  { slug: 'ro-ro', label: "Română - România" },
+  { slug: 'ro-001', label: "Română" }
 ];
 
 /**
@@ -1026,6 +1028,14 @@ PART_TRANSLATIONS['pl-pl'] = {
   5: { title: 'Technologie cyfrowe, oprogramowanie i technika', tagline: 'Wartość publiczna technologii: rząd cyfrowy, sztuczna inteligencja, oprogramowanie, dane i cyberbezpieczeństwo' }
 };
 PART_TRANSLATIONS['pl-001'] = PART_TRANSLATIONS['pl-pl'];
+PART_TRANSLATIONS['ro-ro'] = {
+  1: { title: 'Idei fundamentale', tagline: 'Ce deosebește valoarea publică de valoarea de piață sau de simplul mandat democratic și ce modele o explică' },
+  2: { title: 'Măsurare și dovezi', tagline: 'Trusa de instrumente a analistului: măsurarea rezultatelor, fundamentarea deciziilor, testarea afirmațiilor' },
+  3: { title: 'Sisteme, management și priorități', tagline: 'Cum sunt structurate, finanțate și responsabilizate organizațiile din sectorul public și social' },
+  4: { title: 'Chestiuni globale și societale', tagline: 'Valoarea publică dincolo de o singură organizație: comportament, încredere, planetă și dezbatere publică' },
+  5: { title: 'Tehnologie digitală, software și inginerie', tagline: 'Valoarea publică a tehnologiei: guvernare digitală, inteligență artificială, software, date și securitate cibernetică' }
+};
+PART_TRANSLATIONS['ro-001'] = PART_TRANSLATIONS['ro-ro'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {
