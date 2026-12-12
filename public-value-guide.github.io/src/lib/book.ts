@@ -169,7 +169,9 @@ export const LOCALES: Locale[] = [
   { slug: 'sk-sk', label: "Slovenčina - Slovensko" },
   { slug: 'sk-001', label: "Slovenčina" },
   { slug: 'sl-si', label: "Slovenščina - Slovenija" },
-  { slug: 'sl-001', label: "Slovenščina" }
+  { slug: 'sl-001', label: "Slovenščina" },
+  { slug: 'ta-in', label: "தமிழ் - இந்தியா" },
+  { slug: 'ta-001', label: "தமிழ்" }
 ];
 
 /**
@@ -1056,6 +1058,14 @@ PART_TRANSLATIONS['sl-si'] = {
   5: { title: 'Digitalne tehnologije, programska oprema in inženirstvo', tagline: 'Javna vrednost tehnologije: digitalna vlada, umetna inteligenca, programska oprema, podatki in kibernetska varnost' }
 };
 PART_TRANSLATIONS['sl-001'] = PART_TRANSLATIONS['sl-si'];
+PART_TRANSLATIONS['ta-in'] = {
+  1: { title: 'அடிப்படைக் கருத்துகள்', tagline: 'பொது மதிப்பு சந்தை மதிப்பிலிருந்தும் வெறும் ஜனநாயக ஆணையிலிருந்தும் எவ்வாறு வேறுபடுகிறது, அதை விளக்கும் மாதிரிகள் எவை' },
+  2: { title: 'அளவீடும் சான்றும்', tagline: 'பகுப்பாய்வாளரின் முழுக் கருவிப்பெட்டி: விளைவுகளை அளவிடுதல், முடிவுகளை நியாயப்படுத்துதல், கூற்றுகளைச் சோதித்தல்' },
+  3: { title: 'அமைப்புகள், ஆளுகை, முன்னுரிமைகள்', tagline: 'பொது, சமூகத் துறை அமைப்புகள் எவ்வாறு கட்டமைக்கப்பட்டு, நிதியளிக்கப்பட்டு, பொறுப்புடையவையாக ஆக்கப்படுகின்றன' },
+  4: { title: 'உலகளாவிய, சமூகப் பிரச்சினைகள்', tagline: 'ஓர் அமைப்புக்கு அப்பாற்பட்ட பொது மதிப்பு: நடத்தை, நம்பிக்கை, புவி, பொது உரையாடல்' },
+  5: { title: 'எண்மத் தொழில்நுட்பம், மென்பொருள், பொறியியல்', tagline: 'தொழில்நுட்பத்தின் பொது மதிப்பு: எண்ம அரசாங்கம், செயற்கை நுண்ணறிவு, மென்பொருள், தரவு, இணையப் பாதுகாப்பு' }
+};
+PART_TRANSLATIONS['ta-001'] = PART_TRANSLATIONS['ta-in'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

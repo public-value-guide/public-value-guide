@@ -609,6 +609,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Praktičen priročnik o najboljših praksah ustvarjanja javne vrednosti v javni upravi in socialnem sektorju.",
   "intro": "Ta priročnik je namenjen vodjem organizacij javnega in socialnega sektorja: direktorjem organizacij, lokalnim uradnikom, vodjem nepridobitnih organizacij ter voditeljem politik, digitalizacije, financ in operacij, ki sodelujejo z njimi. Temelji na strateškem trikotniku Marka Moora in teorijo javne vrednosti uporablja pri praktičnih odločitvah v 33 samostojnih temah.",
   "translations": "Prevodi: "
+ },
+ "ta-in": {
+  "tagline": "பொது நிர்வாகத்திலும் சமூகத் துறையிலும் பொது மதிப்பை உருவாக்குவதற்கான சிறந்த நடைமுறைகள் குறித்த நடைமுறை வழிகாட்டி.",
+  "intro": "இந்த வழிகாட்டி பொது, சமூகத் துறை அமைப்புகளின் தலைவர்களுக்கானது: அமைப்புத் தலைவர்கள், உள்ளூர் அதிகாரிகள், இலாப நோக்கற்ற அமைப்புகளின் மேலாளர்கள், அவர்களுடன் பணியாற்றும் கொள்கை, எண்ம, நிதி, செயல்பாட்டுத் தலைவர்கள். இது மார்க் மூரின் உத்திசார் முக்கோணத்தின் மீது கட்டப்பட்டு, 33 தனித்து நிற்கும் தலைப்புகளில் பொது மதிப்புக் கோட்பாட்டை நடைமுறை முடிவுகளுக்குப் பயன்படுத்துகிறது.",
+  "translations": "மொழிபெயர்ப்புகள்: "
+ },
+ "ta-001": {
+  "tagline": "பொது நிர்வாகத்திலும் சமூகத் துறையிலும் பொது மதிப்பை உருவாக்குவதற்கான சிறந்த நடைமுறைகள் குறித்த நடைமுறை வழிகாட்டி.",
+  "intro": "இந்த வழிகாட்டி பொது, சமூகத் துறை அமைப்புகளின் தலைவர்களுக்கானது: அமைப்புத் தலைவர்கள், உள்ளூர் அதிகாரிகள், இலாப நோக்கற்ற அமைப்புகளின் மேலாளர்கள், அவர்களுடன் பணியாற்றும் கொள்கை, எண்ம, நிதி, செயல்பாட்டுத் தலைவர்கள். இது மார்க் மூரின் உத்திசார் முக்கோணத்தின் மீது கட்டப்பட்டு, 33 தனித்து நிற்கும் தலைப்புகளில் பொது மதிப்புக் கோட்பாட்டை நடைமுறை முடிவுகளுக்குப் பயன்படுத்துகிறது.",
+  "translations": "மொழிபெயர்ப்புகள்: "
  }
 };
 
@@ -734,5 +744,7 @@ export const ENDONYMS: Record<string, string> = {
  "sk-sk": "Slovenčina (Slovensko)",
  "sk-001": "Slovenčina",
  "sl-si": "Slovenščina (Slovenija)",
- "sl-001": "Slovenščina"
+ "sl-001": "Slovenščina",
+ "ta-in": "தமிழ் (இந்தியா)",
+ "ta-001": "தமிழ்"
 };

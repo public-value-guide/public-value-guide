@@ -3087,6 +3087,61 @@ const slSi: UiStrings = {
   }
 };
 
+const taIn: UiStrings = {
+  siteTitle: 'Public Value Guide',
+  skipToContent: 'முதன்மை உள்ளடக்கத்துக்குச் செல்',
+  nav: { contents: 'உள்ளடக்கம்', glossary: 'சொற்களஞ்சியம்', index: 'அகரவரிசை', source: 'மூலம்' },
+  breadcrumb: { home: 'முகப்பு', contents: 'உள்ளடக்கம்' },
+  picker: { theme: 'தோற்றம்', locale: 'மொழி', textSize: 'எழுத்து அளவு', share: 'பகிர்',
+    search: 'தேடல்',
+    searchInput: 'வழிகாட்டியில் தேடுங்கள்',
+    searchSubmit: 'தேடலை இயக்கு'
+  },
+  share: {
+    emailLink: 'இணைப்பை மின்னஞ்சலில் அனுப்பு',
+    shareOnLinkedIn: 'LinkedIn-இல் பகிர்',
+    shareOnReddit: 'Reddit-இல் பகிர்',
+    shareOnBluesky: 'Bluesky-இல் பகிர்',
+    shareOnMastodon: 'Mastodon-இல் பகிர்',
+    copyLink: 'இணைப்பை நகலெடு',
+    copied: 'நகலெடுக்கப்பட்டது!',
+    copyFailed: 'நகலெடுக்க இயலவில்லை — முகவரிப் பட்டையிலிருந்து முகவரியை நகலெடுக்கவும்'
+  },
+  contents: {
+    pageTitle: 'உள்ளடக்கம்',
+    lead: 'ஒவ்வொரு தலைப்பையும் தனியாகப் படிக்கலாம். பொது மதிப்புப் பாடமாக முதலிலிருந்து முடிவு வரை படிக்கலாம், அல்லது உங்கள் முன் உள்ள முடிவுக்குப் பொருந்தும் தலைப்புக்கு நேராகச் செல்லலாம்.',
+    readingIn: (label) => `நீங்கள் படிக்கும் பதிப்பு: ${label}. பக்கத்தின் மேலுள்ள தேர்வியால் மொழியை மாற்றலாம்.`,
+    frontMatter: 'முன்னுரைப் பகுதிகள்',
+    part: (n) => `பகுதி ${n}`,
+    reference: 'குறிப்புப் பொருள்'
+  },
+  topic: {
+    topicEyebrow: (n) => `தலைப்பு ${n}`,
+    paginationLabel: 'தலைப்புகள்',
+    onThisPage: 'இந்தப் பக்கத்தில்',
+    previous: 'முந்தையது',
+    next: 'அடுத்தது'
+  },
+  links: { label: 'இணைப்புகள்', skills: 'AI திறன்கள்', llms: 'AI முகவர்களுக்கு (llms.txt)', issues: 'சிக்கலைத் தெரிவிக்கவும்' },
+  results: {
+    label: 'தேடல் முடிவுகள்',
+    heading: (q) => `தேடல்: ${q}`,
+    searching: 'தேடுகிறது …',
+    none: (q) => `"${q}" என்பதற்கு முடிவுகள் இல்லை.`,
+    browse: 'உள்ளடக்கத்தைப் பாருங்கள்',
+    failed: 'தேடல் அட்டவணையை ஏற்ற இயலவில்லை.',
+    count: (n, more) => `முடிவுகள்: ${n}${more ? '+' : ''}`,
+    button: 'தேடு'
+  },
+  footer: {
+    tagline:
+      'பொது நிர்வாகத்திலும் சமூகத் துறையிலும் பொது மதிப்பை உருவாக்குவதற்கான சிறந்த நடைமுறைகள் குறித்த, உலகளாவிய பார்வையுடன் கூடிய நடைமுறை வழிகாட்டி.',
+    sourceAndContributions: 'மூலமும் பங்களிப்புகளும்:',
+    builtWith: 'உருவாக்கப் பயன்பட்டது:',
+    ledBy: 'தலைமை'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -3209,7 +3264,9 @@ const STRINGS: Record<string, UiStrings> = {
   'sk-sk': skSk,
   'sk-001': skSk,
   'sl-si': slSi,
-  'sl-001': slSi
+  'sl-001': slSi,
+  'ta-in': taIn,
+  'ta-001': taIn
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */
