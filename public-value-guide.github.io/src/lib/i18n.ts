@@ -2867,6 +2867,61 @@ const pcmNg: UiStrings = {
   }
 };
 
+const plPl: UiStrings = {
+  siteTitle: 'Public Value Guide',
+  skipToContent: 'Przejdź do treści głównej',
+  nav: { contents: 'Spis treści', glossary: 'Słownik', index: 'Indeks', source: 'Źródło' },
+  breadcrumb: { home: 'Strona główna', contents: 'Spis treści' },
+  picker: { theme: 'Motyw', locale: 'Język', textSize: 'Rozmiar tekstu', share: 'Udostępnij',
+    search: 'Szukaj',
+    searchInput: 'Przeszukaj przewodnik',
+    searchSubmit: 'Rozpocznij wyszukiwanie'
+  },
+  share: {
+    emailLink: 'Wyślij link e-mailem',
+    shareOnLinkedIn: 'Udostępnij na LinkedIn',
+    shareOnReddit: 'Udostępnij na Reddit',
+    shareOnBluesky: 'Udostępnij na Bluesky',
+    shareOnMastodon: 'Udostępnij na Mastodon',
+    copyLink: 'Kopiuj link',
+    copied: 'Skopiowano!',
+    copyFailed: 'Nie udało się skopiować — skopiuj adres z paska adresu'
+  },
+  contents: {
+    pageTitle: 'Spis treści',
+    lead: 'Każdy temat może stać samodzielnie. Czytaj od początku do końca jak kurs wartości publicznej albo przejdź prosto do tematu, który odpowiada decyzji, przed którą stoisz.',
+    readingIn: (label) => `Czytasz wydanie: ${label}. Użyj selektora u góry strony, aby zmienić język.`,
+    frontMatter: 'Część wstępna',
+    part: (n) => `Część ${n}`,
+    reference: 'Materiały referencyjne'
+  },
+  topic: {
+    topicEyebrow: (n) => `Temat ${n}`,
+    paginationLabel: 'Tematy',
+    onThisPage: 'Na tej stronie',
+    previous: 'Poprzedni',
+    next: 'Następny'
+  },
+  links: { label: 'Odnośniki', skills: 'Umiejętności AI', llms: 'Dla agentów AI (llms.txt)', issues: 'Zgłoś problem' },
+  results: {
+    label: 'Wyniki wyszukiwania',
+    heading: (q) => `Wyszukiwanie: ${q}`,
+    searching: 'Szukam…',
+    none: (q) => `Brak wyników dla „${q}”.`,
+    browse: 'Przeglądaj spis treści',
+    failed: 'Nie udało się wczytać indeksu wyszukiwania.',
+    count: (n, more) => `Wyniki: ${n}${more ? '+' : ''}`,
+    button: 'Szukaj'
+  },
+  footer: {
+    tagline:
+      'Praktyczny przewodnik, z perspektywą globalną, po najlepszych praktykach tworzenia wartości publicznej w rządzie i sektorze społecznym.',
+    sourceAndContributions: 'Źródło i wkład:',
+    builtWith: 'Zbudowano za pomocą',
+    ledBy: 'Kierowany przez'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -2981,7 +3036,9 @@ const STRINGS: Record<string, UiStrings> = {
   'mt-001': mtMt,
   'pa-001': pa001,
   'pcm-ng': pcmNg,
-  'pcm-001': pcmNg
+  'pcm-001': pcmNg,
+  'pl-pl': plPl,
+  'pl-001': plPl
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */

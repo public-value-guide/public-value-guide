@@ -161,7 +161,9 @@ export const LOCALES: Locale[] = [
   { slug: 'mt-001', label: "Malti" },
   { slug: 'pa-001', label: "ਪੰਜਾਬੀ" },
   { slug: 'pcm-ng', label: "Naijá - Nigeria" },
-  { slug: 'pcm-001', label: "Naijá" }
+  { slug: 'pcm-001', label: "Naijá" },
+  { slug: 'pl-pl', label: "Polski - Polska" },
+  { slug: 'pl-001', label: "Polski" }
 ];
 
 /**
@@ -1016,6 +1018,14 @@ PART_TRANSLATIONS['pcm-ng'] = {
   5: { title: 'Digital, Software, and Technology', tagline: 'Public value of technology: digital government, AI, software, data, and cybersecurity' }
 };
 PART_TRANSLATIONS['pcm-001'] = PART_TRANSLATIONS['pcm-ng'];
+PART_TRANSLATIONS['pl-pl'] = {
+  1: { title: 'Idee fundamentalne', tagline: 'Czym wartość publiczna różni się od wartości rynkowej lub samego mandatu demokratycznego i jakie modele ją wyjaśniają' },
+  2: { title: 'Pomiar i dowody', tagline: 'Zestaw narzędzi analityka: mierzyć rezultaty, uzasadniać decyzje, testować twierdzenia' },
+  3: { title: 'Systemy, zarządzanie i priorytety', tagline: 'Jak organizacje sektora publicznego i społecznego są ustrukturyzowane, finansowane i rozliczane' },
+  4: { title: 'Sprawy globalne i społeczne', tagline: 'Wartość publiczna poza jedną organizacją: zachowania, zaufanie, planeta i debata publiczna' },
+  5: { title: 'Technologie cyfrowe, oprogramowanie i technika', tagline: 'Wartość publiczna technologii: rząd cyfrowy, sztuczna inteligencja, oprogramowanie, dane i cyberbezpieczeństwo' }
+};
+PART_TRANSLATIONS['pl-001'] = PART_TRANSLATIONS['pl-pl'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

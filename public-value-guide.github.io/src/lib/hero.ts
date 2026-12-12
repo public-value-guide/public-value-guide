@@ -569,6 +569,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Practical guide to best practices for how to create public value inside government and di social sector.",
   "intro": "Dis guide na for people wey dey lead public and social sector organizations: heads of organizations, local government officials, nonprofit directors, and di policy, digital, finance, and operations leaders wey dey work with dem. E start from Mark Moore strategic triangle and e apply public value theory to practical decisions across 33 topiks wey fit stand alone.",
   "translations": "Translations: "
+ },
+ "pl-pl": {
+  "tagline": "Praktyczny przewodnik po najlepszych praktykach tworzenia wartości publicznej w rządzie i sektorze społecznym.",
+  "intro": "Ten przewodnik jest przeznaczony dla osób kierujących organizacjami sektora publicznego i społecznego: szefów organizacji, urzędników samorządowych, dyrektorów organizacji non-profit oraz liderów polityki, cyfryzacji, finansów i operacji, którzy z nimi pracują. Wychodzi od trójkąta strategicznego Marka Moore'a i stosuje teorię wartości publicznej do praktycznych decyzji w 33 samodzielnych tematach.",
+  "translations": "Tłumaczenia: "
+ },
+ "pl-001": {
+  "tagline": "Praktyczny przewodnik po najlepszych praktykach tworzenia wartości publicznej w rządzie i sektorze społecznym.",
+  "intro": "Ten przewodnik jest przeznaczony dla osób kierujących organizacjami sektora publicznego i społecznego: szefów organizacji, urzędników samorządowych, dyrektorów organizacji non-profit oraz liderów polityki, cyfryzacji, finansów i operacji, którzy z nimi pracują. Wychodzi od trójkąta strategicznego Marka Moore'a i stosuje teorię wartości publicznej do praktycznych decyzji w 33 samodzielnych tematach.",
+  "translations": "Tłumaczenia: "
  }
 };
 
@@ -686,5 +696,7 @@ export const ENDONYMS: Record<string, string> = {
  "mt-001": "Malti",
  "pa-001": "ਪੰਜਾਬੀ",
  "pcm-ng": "Naijá (Nigeria)",
- "pcm-001": "Naijá"
+ "pcm-001": "Naijá",
+ "pl-pl": "Polski (Polska)",
+ "pl-001": "Polski"
 };
