@@ -3032,6 +3032,61 @@ const skSk: UiStrings = {
   }
 };
 
+const slSi: UiStrings = {
+  siteTitle: 'Public Value Guide',
+  skipToContent: 'Preskoči na glavno vsebino',
+  nav: { contents: 'Vsebina', glossary: 'Slovar', index: 'Kazalo', source: 'Vir' },
+  breadcrumb: { home: 'Domov', contents: 'Vsebina' },
+  picker: { theme: 'Tema', locale: 'Jezik', textSize: 'Velikost besedila', share: 'Deli',
+    search: 'Iskanje',
+    searchInput: 'Iskanje po priročniku',
+    searchSubmit: 'Zaženi iskanje'
+  },
+  share: {
+    emailLink: 'Pošlji povezavo po e-pošti',
+    shareOnLinkedIn: 'Deli na LinkedIn',
+    shareOnReddit: 'Deli na Reddit',
+    shareOnBluesky: 'Deli na Bluesky',
+    shareOnMastodon: 'Deli na Mastodon',
+    copyLink: 'Kopiraj povezavo',
+    copied: 'Kopirano!',
+    copyFailed: 'Kopiranje ni uspelo — kopirajte naslov iz naslovne vrstice'
+  },
+  contents: {
+    pageTitle: 'Vsebina',
+    lead: 'Vsako temo je mogoče brati samostojno. Berite od začetka do konca kot tečaj javne vrednosti ali pojdite neposredno na temo, ki ustreza odločitvi, s katero se soočate.',
+    readingIn: (label) => `Berete izdajo: ${label}. Jezik zamenjate z izbirnikom na vrhu strani.`,
+    frontMatter: 'Uvodni deli',
+    part: (n) => `Del ${n}`,
+    reference: 'Referenčno gradivo'
+  },
+  topic: {
+    topicEyebrow: (n) => `Tema ${n}`,
+    paginationLabel: 'Teme',
+    onThisPage: 'Na tej strani',
+    previous: 'Prejšnja',
+    next: 'Naslednja'
+  },
+  links: { label: 'Povezave', skills: 'Spretnosti UI', llms: 'Za agente UI (llms.txt)', issues: 'Prijavite težavo' },
+  results: {
+    label: 'Rezultati iskanja',
+    heading: (q) => `Iskanje: ${q}`,
+    searching: 'Iščem …',
+    none: (q) => `Ni rezultatov za »${q}«.`,
+    browse: 'Prebrskaj vsebino',
+    failed: 'Iskalnega indeksa ni bilo mogoče naložiti.',
+    count: (n, more) => `Rezultatov: ${n}${more ? '+' : ''}`,
+    button: 'Išči'
+  },
+  footer: {
+    tagline:
+      'Praktičen priročnik z globalnim pogledom o najboljših praksah ustvarjanja javne vrednosti v javni upravi in socialnem sektorju.',
+    sourceAndContributions: 'Vir in prispevki:',
+    builtWith: 'Izdelano z',
+    ledBy: 'Vodi'
+  }
+};
+
 const STRINGS: Record<string, UiStrings> = {
   'en-gb-oxendict': enGbOxendict,
   'en-gb': enGb,
@@ -3152,7 +3207,9 @@ const STRINGS: Record<string, UiStrings> = {
   'ro-ro': roRo,
   'ro-001': roRo,
   'sk-sk': skSk,
-  'sk-001': skSk
+  'sk-001': skSk,
+  'sl-si': slSi,
+  'sl-001': slSi
 };
 
 /** UI chrome strings for `locale`, falling back to English if the locale is unknown. */

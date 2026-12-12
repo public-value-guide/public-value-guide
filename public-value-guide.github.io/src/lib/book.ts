@@ -167,7 +167,9 @@ export const LOCALES: Locale[] = [
   { slug: 'ro-ro', label: "Română - România" },
   { slug: 'ro-001', label: "Română" },
   { slug: 'sk-sk', label: "Slovenčina - Slovensko" },
-  { slug: 'sk-001', label: "Slovenčina" }
+  { slug: 'sk-001', label: "Slovenčina" },
+  { slug: 'sl-si', label: "Slovenščina - Slovenija" },
+  { slug: 'sl-001', label: "Slovenščina" }
 ];
 
 /**
@@ -1046,6 +1048,14 @@ PART_TRANSLATIONS['sk-sk'] = {
   5: { title: 'Digitálne technológie, softvér a inžinierstvo', tagline: 'Verejná hodnota technológií: digitálna vláda, umelá inteligencia, softvér, údaje a kybernetická bezpečnosť' }
 };
 PART_TRANSLATIONS['sk-001'] = PART_TRANSLATIONS['sk-sk'];
+PART_TRANSLATIONS['sl-si'] = {
+  1: { title: 'Temeljne zamisli', tagline: 'Po čem se javna vrednost razlikuje od tržne vrednosti ali zgolj demokratičnega mandata in kateri modeli jo pojasnjujejo' },
+  2: { title: 'Merjenje in dokazi', tagline: 'Analitikov kompleten nabor orodij: merjenje rezultatov, utemeljevanje odločitev, preizkušanje trditev' },
+  3: { title: 'Sistemi, upravljanje in prednostne naloge', tagline: 'Kako so organizacije javnega in socialnega sektorja strukturirane, financirane in odgovorne' },
+  4: { title: 'Globalna in družbena vprašanja', tagline: 'Javna vrednost onkraj ene organizacije: vedenje, zaupanje, planet in javna razprava' },
+  5: { title: 'Digitalne tehnologije, programska oprema in inženirstvo', tagline: 'Javna vrednost tehnologije: digitalna vlada, umetna inteligenca, programska oprema, podatki in kibernetska varnost' }
+};
+PART_TRANSLATIONS['sl-001'] = PART_TRANSLATIONS['sl-si'];
 
 /** `PARTS`, translated for `locale` where a translation exists, English otherwise. */
 export function partsFor(locale: string): Part[] {

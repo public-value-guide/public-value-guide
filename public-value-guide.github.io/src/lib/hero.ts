@@ -599,6 +599,16 @@ export const HERO: Record<string, { tagline: string; intro?: string; translation
   "tagline": "Praktická príručka o najlepších postupoch tvorby verejnej hodnoty vo verejnej správe a v sociálnom sektore.",
   "intro": "Táto príručka je určená tým, ktorí vedú organizácie verejného a sociálneho sektora: riaditeľom organizácií, miestnym úradníkom, vedúcim neziskových organizácií a lídrom v oblasti politiky, digitalizácie, financií a prevádzky, ktorí s nimi spolupracujú. Vychádza zo strategického trojuholníka Marka Moorea a uplatňuje teóriu verejnej hodnoty na praktické rozhodnutia v 33 samostatných témach.",
   "translations": "Preklady: "
+ },
+ "sl-si": {
+  "tagline": "Praktičen priročnik o najboljših praksah ustvarjanja javne vrednosti v javni upravi in socialnem sektorju.",
+  "intro": "Ta priročnik je namenjen vodjem organizacij javnega in socialnega sektorja: direktorjem organizacij, lokalnim uradnikom, vodjem nepridobitnih organizacij ter voditeljem politik, digitalizacije, financ in operacij, ki sodelujejo z njimi. Temelji na strateškem trikotniku Marka Moora in teorijo javne vrednosti uporablja pri praktičnih odločitvah v 33 samostojnih temah.",
+  "translations": "Prevodi: "
+ },
+ "sl-001": {
+  "tagline": "Praktičen priročnik o najboljših praksah ustvarjanja javne vrednosti v javni upravi in socialnem sektorju.",
+  "intro": "Ta priročnik je namenjen vodjem organizacij javnega in socialnega sektorja: direktorjem organizacij, lokalnim uradnikom, vodjem nepridobitnih organizacij ter voditeljem politik, digitalizacije, financ in operacij, ki sodelujejo z njimi. Temelji na strateškem trikotniku Marka Moora in teorijo javne vrednosti uporablja pri praktičnih odločitvah v 33 samostojnih temah.",
+  "translations": "Prevodi: "
  }
 };
 
@@ -722,5 +732,7 @@ export const ENDONYMS: Record<string, string> = {
  "ro-ro": "Română (România)",
  "ro-001": "Română",
  "sk-sk": "Slovenčina (Slovensko)",
- "sk-001": "Slovenčina"
+ "sk-001": "Slovenčina",
+ "sl-si": "Slovenščina (Slovenija)",
+ "sl-001": "Slovenščina"
 };
