@@ -889,21 +889,6 @@ body {
         font-size: 1.75em;
     }
 
-    /* .site-header wraps at this width (see .site-header's flex-wrap) and
-       .picker-bar drops to its own row, left-aligned under the nav rather
-       than pinned to the header's right edge as on a wide viewport. A
-       popup anchored to its own trigger's *end* edge (the desktop choice,
-       made when every trigger sits near the header's right edge) then
-       hangs mostly off-screen to the left from the *left-most* of the
-       four clustered icon buttons — anchor from the trigger's start edge
-       here instead, since there is room to the right of the cluster but
-       not to the left of it. */
-    .listbox,
-    .share-picker-list {
-        inset-inline-start: 0;
-        inset-inline-end: auto;
-    }
-
     .listbox {
         max-width: calc(100vw - 2 * var(--lily-space-md) - 2 * var(--lily-space-lg));
     }
