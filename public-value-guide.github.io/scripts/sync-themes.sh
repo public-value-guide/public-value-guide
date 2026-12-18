@@ -10,13 +10,9 @@
 # `postinstall`), so the directory is gitignored rather than committed — unlike
 # `src/content/`, there is nothing here to review or diff by hand.
 #
-# Institution-specific themes (NHS England/Scotland/Wales, UK GOV.UK GDS, US
-# USWDS) are deliberately excluded: this book is not any of those
-# institutions, and shipping their themes would imply an affiliation that
-# does not exist. Every excluded slug starts with `united-kingdom-` or
-# `united-states-` (see the package's own index.md for the full 45-theme
-# list), so the filter below is a prefix check, not a hardcoded exclusion
-# list that could silently drift from what the package actually ships.
+# Every theme in the package is copied, including the UK and US public-sector
+# ones (GOV.UK, NHS, USWDS): the spec asks for all Lily default themes, and
+# `+layout.svelte` offers them all.
 #
 # Usage:
 #   ./scripts/sync-themes.sh
@@ -39,17 +35,10 @@ rm -rf "$destination"
 mkdir -p "$destination"
 
 total=0
-skipped=0
 for theme_file in "$source_dir"/*.css; do
     name=$(basename "$theme_file")
-    case "$name" in
-        united-kingdom-*|united-states-*)
-            skipped=$((skipped + 1))
-            continue
-            ;;
-    esac
     cp "$theme_file" "$destination/$name"
     total=$((total + 1))
 done
 
-echo "Synced $total generic themes to static/assets/themes/ (skipped $skipped institution-specific themes) from @lilydesignsystem/themes"
+echo "Synced $total themes to static/assets/themes/ from @lilydesignsystem/themes"

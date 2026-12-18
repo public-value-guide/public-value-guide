@@ -868,6 +868,9 @@ body {
         position-area: none;
         width: auto;
         max-width: none;
+        /* The theme's cap is a percentage of the containing block, here the
+           40px button row, which would cut the field off. */
+        max-height: none;
         margin: 0;
     }
 }

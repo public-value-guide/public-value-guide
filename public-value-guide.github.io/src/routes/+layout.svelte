@@ -17,19 +17,34 @@
   import { ui } from '#lib/i18n.js';
 
   /**
-   * `DEFAULT_THEMES`, minus the institution-specific themes (NHS
-   * England/Scotland/Wales, UK GOV.UK GDS, US USWDS) that
-   * `scripts/sync-themes.sh` excludes when it copies
-   * `@lilydesignsystem/themes` into `static/assets/themes/` — this book is
-   * not any of those institutions. Every excluded slug starts with
-   * `united-kingdom-` or `united-states-`, matching that script's own
-   * prefix filter, so the two stay in sync without a duplicated name list.
-   * Without this, the picker would offer a theme with no stylesheet behind
-   * it to load.
+   * Every Lily default theme, in the order the spec asks for: alphabetical by
+   * the name shown (as `DEFAULT_THEMES` already is), with the UK and US themes
+   * moved to the end. `sortThemes: false` below keeps the picker from sorting
+   * them back in among the rest. `scripts/sync-themes.sh` copies every theme
+   * in `@lilydesignsystem/themes`, so each one here has a stylesheet.
+   *
+   * `NEWER_THEMES` are in `@lilydesignsystem/themes` 0.16.0 but not yet in
+   * `svelte-picker-bar` 0.12.0's `DEFAULT_THEMES`; the `Set` drops the
+   * duplicates once it lists them, and this array can then go.
    */
-  const GENERIC_THEMES = DEFAULT_THEMES.filter(
-    (slug) => !slug.startsWith('united-kingdom-') && !slug.startsWith('united-states-')
-  );
+  const NEWER_THEMES = [
+    'argentina-poncho',
+    'australia-health-design-system',
+    'australia-new-south-wales-design-system',
+    'australia-queensland-government-design-system',
+    'italy-designers-italia',
+    'united-arab-emirates-aegov-design-system',
+    'united-nations'
+  ];
+  const isUkOrUsTheme = (slug: string) =>
+    slug.startsWith('united-kingdom-') || slug.startsWith('united-states-');
+  const THEMES = [
+    // Outside the UK and US, slugs sort in the same order as the names shown.
+    ...[...new Set([...DEFAULT_THEMES, ...NEWER_THEMES])]
+      .filter((slug) => !isUkOrUsTheme(slug))
+      .sort(),
+    ...DEFAULT_THEMES.filter(isUkOrUsTheme)
+  ];
 
   let { children } = $props();
 
@@ -219,10 +234,14 @@
       linkProps={{ navigate: searchNavigate }}
       searchProps={{ navigate: searchNavigate }}
       themesUrl="/assets/themes/"
-      themes={browser ? GENERIC_THEMES : []}
+      themes={browser ? THEMES : []}
       themeProps={{
         defaultValue: 'light',
         detectFromSystem: true,
+        sortThemes: false,
+        themeLabels: {
+          'united-arab-emirates-aegov-design-system': 'United Arab Emirates AEGOV Design System'
+        },
         storageKey: 'public-value-guide-theme'
       }}
       locales={browser ? LOCALE_SLUGS : []}

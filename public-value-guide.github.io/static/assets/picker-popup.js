@@ -1,11 +1,13 @@
 /* Pickerbar dropdowns: open directly under their own button, never at the far
-   left, never shifting the page, and always inside the viewport. */
+   left, never shifting the page, and always inside the viewport. `max-height`
+   is set here because the theme's own cap is a percentage of the room beside
+   the button, which under this positioning is the button's 40px height. */
 (function () {
   var css =
     '.theme-picker,.locale-picker,.text-size-picker,.motion-picker,.link-picker,.share-picker{position:relative}' +
     'ul[class*="-picker-list"],[class*="-picker"] .listbox{position:absolute!important;position-area:none!important;' +
     'inset:100% 0 auto auto!important;margin:4px 0 0!important;min-width:0!important;width:max-content!important;' +
-    'max-width:min(20rem,calc(100vw - 1.5rem))!important;translate:none;transition:none!important}' +
+    'max-width:min(20rem,calc(100vw - 1.5rem))!important;max-height:60vh!important;translate:none;transition:none!important}' +
     '@media (max-width:40rem){ul[class*="-picker-list"],[class*="-picker"] .listbox{inset:100% auto auto 0!important}}';
   var st = document.createElement('style');
   st.textContent = css;
